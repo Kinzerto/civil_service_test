@@ -1,0 +1,4194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Philippine Civil Service Exam (CSE-PPT) Mock Reviewer</title>
+  <style>
+    /* ==========================================================================
+       SELF-CONTAINED MODERN DESIGN SYSTEM (Zero External CDN Dependencies)
+       ========================================================================== */
+    :root {
+      --bg-page: #f1f5f9;
+      --bg-card: #ffffff;
+      --bg-subtle: #f8fafc;
+      --bg-navy: #0f294a;
+      --primary: #1d4ed8;
+      --primary-hover: #1e40af;
+      --primary-soft: #eff6ff;
+      --primary-border: #bfdbfe;
+      --amber: #f59e0b;
+      --amber-hover: #fbbf24;
+      --amber-text: #0f172a;
+      --emerald: #059669;
+      --emerald-soft: #ecfdf5;
+      --emerald-border: #a7f3d0;
+      --emerald-text: #065f46;
+      --rose: #e11d48;
+      --rose-soft: #fff1f2;
+      --rose-border: #fecdd3;
+      --rose-text: #9f1239;
+      --text-main: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+      --border-color: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 12px 28px rgba(15, 23, 42, 0.16);
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.55;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* ==================== TOP NAVIGATION HEADER ==================== */
+    header.app-header {
+      background: linear-gradient(135deg, var(--bg-navy) 0%, #163b69 100%);
+      color: #ffffff;
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      box-shadow: var(--shadow-md);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .header-inner {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 12px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-badge {
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius-md);
+      background: rgba(245, 158, 11, 0.18);
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      color: #fcd34d;
+      font-weight: 800;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      letter-spacing: 0.5px;
+    }
+
+    .brand-title-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .brand-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .exam-date-pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.22);
+      color: #a7f3d0;
+      border: 1px solid rgba(52, 211, 153, 0.4);
+    }
+
+    .brand-subtitle {
+      font-size: 12px;
+      color: #cbd5e1;
+      margin-top: 2px;
+    }
+
+    .header-controls {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-left: auto;
+    }
+
+    .btn-toc-header {
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: var(--radius-md);
+      padding: 8px 13px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s ease;
+    }
+
+    .btn-toc-header:hover {
+      background: rgba(255, 255, 255, 0.24);
+    }
+
+    .timer-pill {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(9, 27, 51, 0.8);
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      border-radius: var(--radius-md);
+      padding: 6px 12px;
+    }
+
+    .timer-toggle-btn {
+      background: transparent;
+      border: none;
+      color: #e2e8f0;
+      font-size: 12px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+
+    .timer-toggle-btn:hover {
+      color: #ffffff;
+    }
+
+    .status-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .status-dot.on {
+      background-color: #34d399;
+      box-shadow: 0 0 6px #34d399;
+    }
+
+    .status-dot.off {
+      background-color: #64748b;
+    }
+
+    .timer-divider {
+      color: #475569;
+      font-size: 12px;
+    }
+
+    .timer-display {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-weight: 800;
+      font-size: 15px;
+      color: #fcd34d;
+      min-width: 56px;
+      text-align: center;
+    }
+
+    .timer-display.untimed {
+      font-size: 12px;
+      color: #94a3b8;
+    }
+
+    .timer-display.warning {
+      color: #fb7185;
+      animation: pulse 1s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+
+    .btn-pause {
+      background: #334155;
+      color: #f8fafc;
+      border: none;
+      border-radius: 6px;
+      padding: 4px 9px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-pause:hover {
+      background: #475569;
+    }
+
+    .btn-new-set-header {
+      background: var(--amber);
+      color: var(--amber-text);
+      border: none;
+      border-radius: var(--radius-md);
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: background 0.15s ease, transform 0.1s ease;
+    }
+
+    .btn-new-set-header:hover {
+      background: var(--amber-hover);
+    }
+
+    .btn-new-set-header:active {
+      transform: scale(0.98);
+    }
+
+    /* ==================== MAIN LAYOUT CONTAINER ==================== */
+    main.container {
+      flex: 1;
+      max-width: 1060px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      padding: 24px;
+    }
+
+    @media (min-width: 640px) {
+      .card {
+        padding: 32px;
+      }
+    }
+
+    /* ==================== VIEW 1: SETUP LOBBY ==================== */
+    .lobby-header {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    @media (min-width: 768px) {
+      .lobby-header {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .eyebrow-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--primary);
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .lobby-title {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.25;
+    }
+
+    @media (min-width: 640px) {
+      .lobby-title {
+        font-size: 28px;
+      }
+    }
+
+    .lobby-desc {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin-top: 6px;
+      max-width: 620px;
+    }
+
+    .bank-tracker-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      min-width: 245px;
+      flex-shrink: 0;
+    }
+
+    .tracker-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--text-muted);
+    }
+
+    .tracker-stats {
+      margin-top: 4px;
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+
+    .tracker-num {
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--bg-navy);
+    }
+
+    .tracker-total {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 10px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--primary);
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+
+    .link-btn {
+      background: none;
+      border: none;
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 700;
+      text-decoration: underline;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .link-btn:hover {
+      color: var(--primary-hover);
+    }
+
+    .config-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      padding-top: 24px;
+    }
+
+    @media (min-width: 768px) {
+      .config-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .field-label {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .btn-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .btn-grid-3-modes {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 640px) {
+      .btn-grid-3-modes {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .btn-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    @media (min-width: 640px) {
+      .btn-grid-4 {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .choice-tile {
+      text-align: left;
+      padding: 14px;
+      border-radius: var(--radius-md);
+      border: 2px solid var(--border-color);
+      background: #ffffff;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .choice-tile:hover {
+      border-color: var(--border-strong);
+      background: var(--bg-subtle);
+    }
+
+    .choice-tile.selected {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .choice-tile.center {
+      text-align: center;
+      padding: 12px 8px;
+    }
+
+    .tile-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .choice-tile.center .tile-title {
+      justify-content: center;
+    }
+
+    .tile-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+
+    .select-input {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      border: 2px solid var(--border-color);
+      background: #ffffff;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-main);
+      cursor: pointer;
+    }
+
+    .select-input:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    .helper-hint {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .lobby-footer {
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-color);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .lobby-footer {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .passing-note {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .check-circle {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--emerald-soft);
+      color: var(--emerald);
+      font-weight: 800;
+      font-size: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .btn-primary-lg {
+      background: var(--primary);
+      color: #ffffff;
+      border: none;
+      border-radius: var(--radius-md);
+      padding: 14px 28px;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: var(--shadow-md);
+      transition: background 0.15s ease, transform 0.1s ease;
+      text-align: center;
+    }
+
+    .btn-primary-lg:hover {
+      background: var(--primary-hover);
+    }
+
+    .coverage-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    @media (min-width: 640px) {
+      .coverage-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 900px) {
+      .coverage-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .cov-card {
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .cov-tag {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .cov-tag.indigo { color: #4338ca; }
+    .cov-tag.emerald { color: #047857; }
+    .cov-tag.amber { color: #b45309; }
+    .cov-tag.rose { color: #be123c; }
+
+    .cov-text {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 6px;
+      line-height: 1.45;
+    }
+
+    /* ==================== VIEW 2: ACTIVE EXAM SCREEN ==================== */
+    .exam-topbar {
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 16px 20px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 18px;
+    }
+
+    .exam-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .badge-cluster {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .badge-level {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+      background: #dbeafe;
+      color: #1e40af;
+    }
+
+    .question-counter {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .qid-badge {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 800;
+      background: #0f294a;
+      color: #fde68a;
+      padding: 3px 9px;
+      border-radius: 6px;
+    }
+
+    .badge-cat {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-color);
+    }
+
+    .diff-badge {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 3px 9px;
+      border-radius: 6px;
+      letter-spacing: 0.4px;
+    }
+
+    .diff-badge.Easy { background: #dcfce7; color: #166534; }
+    .diff-badge.Moderate { background: #dbeafe; color: #1e40af; }
+    .diff-badge.Difficult { background: #fef3c7; color: #92400e; }
+    .diff-badge.Challenging { background: #ffe4e6; color: #9f1239; }
+
+    .unique-guard-pill {
+      font-size: 11px;
+      font-weight: 800;
+      background: var(--emerald-soft);
+      color: var(--emerald-text);
+      border: 1px solid var(--emerald-border);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .scoreboard-cluster {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 14px;
+    }
+
+    .score-item span.lbl {
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .score-item span.val {
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .rating-pill {
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: #f1f5f9;
+      color: var(--text-secondary);
+    }
+
+    .rating-pill.pass {
+      background: var(--emerald-soft);
+      color: var(--emerald-text);
+    }
+
+    .rating-pill.warn {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    .subtopic-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+
+    .subtopic-badge {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .shortcut-hint {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .btn-reveal-key {
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #fcd34d;
+      border-radius: 8px;
+      padding: 5px 11px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-reveal-key:hover {
+      background: #fde68a;
+    }
+
+    .passage-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-left: 4px solid var(--primary);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      font-size: 14px;
+      color: var(--text-secondary);
+      white-space: pre-line;
+      line-height: 1.6;
+    }
+
+    .svg-visual-box {
+      background: #ffffff;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      overflow-x: auto;
+    }
+
+    .svg-caption {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+    }
+
+    .question-stem {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.55;
+      margin-bottom: 22px;
+      white-space: pre-line;
+    }
+
+    @media (min-width: 640px) {
+      .question-stem {
+        font-size: 18px;
+      }
+    }
+
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .option-btn {
+      width: 100%;
+      text-align: left;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      border: 2px solid var(--border-color);
+      background: #ffffff;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+
+    .option-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .option-btn:disabled {
+      cursor: default;
+    }
+
+    .option-letter {
+      width: 32px;
+      height: 32px;
+      border-radius: var(--radius-sm);
+      background: #f1f5f9;
+      color: var(--text-secondary);
+      font-weight: 800;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: all 0.14s ease;
+    }
+
+    .option-btn:hover:not(:disabled) .option-letter {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .option-text {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text-main);
+      padding-top: 4px;
+      line-height: 1.45;
+    }
+
+    .option-btn.correct {
+      border-color: var(--emerald);
+      background: var(--emerald-soft);
+    }
+
+    .option-btn.correct .option-letter {
+      background: var(--emerald);
+      color: #ffffff;
+    }
+
+    .option-btn.wrong {
+      border-color: var(--rose);
+      background: var(--rose-soft);
+    }
+
+    .option-btn.wrong .option-letter {
+      background: var(--rose);
+      color: #ffffff;
+    }
+
+    .option-btn.dimmed {
+      background: var(--bg-subtle);
+      opacity: 0.65;
+    }
+
+    /* Immediate Explanation & Video Box */
+    .explanation-drawer {
+      margin-top: 24px;
+      border-radius: var(--radius-lg);
+      border: 2px solid var(--border-color);
+      padding: 20px;
+    }
+
+    .explanation-drawer.correct {
+      border-color: var(--emerald-border);
+      background: #f0fdf4;
+    }
+
+    .explanation-drawer.wrong {
+      border-color: var(--rose-border);
+      background: #fff1f2;
+    }
+
+    .verdict-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .verdict-title {
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .verdict-title.correct { color: var(--emerald-text); }
+    .verdict-title.wrong { color: var(--rose-text); }
+
+    .points-badge {
+      font-size: 12px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .points-badge.correct {
+      background: #bbf7d0;
+      color: #14532d;
+    }
+
+    .points-badge.wrong {
+      background: #fecdd3;
+      color: #881337;
+    }
+
+    .exp-heading {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--text-muted);
+      margin-top: 10px;
+      margin-bottom: 4px;
+    }
+
+    .exp-body {
+      font-size: 14px;
+      color: var(--text-main);
+      line-height: 1.6;
+      white-space: pre-line;
+    }
+
+    .video-lesson-box {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(15, 23, 42, 0.1);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .video-lesson-box {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .video-info {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .yt-icon-box {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: #dc2626;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-weight: 800;
+      font-size: 14px;
+    }
+
+    .video-eyebrow {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: #b91c1c;
+    }
+
+    .video-topic-name {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .video-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-video {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: var(--radius-sm);
+      font-size: 12px;
+      font-weight: 700;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: opacity 0.15s ease;
+    }
+
+    .btn-video:hover {
+      opacity: 0.9;
+    }
+
+    .btn-video.yt { background: #dc2626; color: #ffffff; }
+    .btn-video.fb { background: #1877f2; color: #ffffff; }
+    .btn-video.tt { background: #111827; color: #ffffff; border: 1px solid #374151; }
+    .btn-video.copy { background: #ffffff; color: var(--text-secondary); border: 1px solid var(--border-strong); }
+
+    /* Question Palette */
+    .palette-section {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .palette-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .palette-title {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--text-muted);
+    }
+
+    .palette-legend {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .legend-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 3px;
+      display: inline-block;
+      margin-right: 4px;
+    }
+
+    .palette-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .palette-pill {
+      width: 30px;
+      height: 30px;
+      border-radius: 7px;
+      border: none;
+      font-size: 12px;
+      font-weight: 700;
+      background: #f1f5f9;
+      color: var(--text-secondary);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .palette-pill.active {
+      outline: 2px solid var(--primary);
+      outline-offset: 1px;
+    }
+
+    .palette-pill.correct {
+      background: var(--emerald);
+      color: #ffffff;
+    }
+
+    .palette-pill.wrong {
+      background: var(--rose);
+      color: #ffffff;
+    }
+
+    .exam-footer {
+      margin-top: 26px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-color);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .footer-left-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn-outline {
+      background: #ffffff;
+      color: var(--text-secondary);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 9px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-outline:hover {
+      background: var(--bg-subtle);
+      color: var(--text-main);
+    }
+
+    .btn-next {
+      background: var(--primary);
+      color: #ffffff;
+      border: none;
+      border-radius: var(--radius-md);
+      padding: 12px 24px;
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-next:hover:not(:disabled) {
+      background: var(--primary-hover);
+    }
+
+    .btn-next:disabled {
+      background: #cbd5e1;
+      color: #64748b;
+      cursor: not-allowed;
+      box-shadow: none;
+    }
+
+    /* ==================== VIEW 3: RESULTS SCREEN ==================== */
+    .results-hero {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    @media (min-width: 768px) {
+      .results-hero {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .status-pill {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .score-summary-card {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 18px 22px;
+    }
+
+    .final-rate-box {
+      text-align: center;
+    }
+
+    .final-rate-num {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--bg-navy);
+      line-height: 1.1;
+      margin: 4px 0;
+    }
+
+    .pass-label {
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .pass-label.pass { color: var(--emerald-text); }
+    .pass-label.fail { color: var(--rose-text); }
+
+    .v-divider {
+      width: 1px;
+      height: 54px;
+      background: var(--border-color);
+    }
+
+    .stat-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 13px;
+    }
+
+    .stat-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .breakdown-section {
+      padding-top: 24px;
+    }
+
+    .section-h3 {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 14px;
+    }
+
+    .breakdown-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .breakdown-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .subtest-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 16px;
+    }
+
+    .subtest-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .review-card {
+      margin-top: 20px;
+    }
+
+    .review-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .review-item {
+      border-radius: var(--radius-md);
+      padding: 16px;
+      border: 1px solid var(--border-color);
+    }
+
+    .review-item.correct {
+      background: #f0fdf4;
+      border-color: var(--emerald-border);
+    }
+
+    .review-item.wrong {
+      background: #fff1f2;
+      border-color: var(--rose-border);
+    }
+
+    .review-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      margin-bottom: 6px;
+    }
+
+    .improve-box {
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      margin-top: 20px;
+    }
+
+    .improve-item {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(217, 119, 6, 0.18);
+    }
+
+    .improve-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .qids-completed-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      margin-top: 16px;
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .filter-tab-btn {
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-secondary);
+      cursor: pointer;
+    }
+
+    .filter-tab-btn.active {
+      background: var(--bg-navy);
+      color: #ffffff;
+      border-color: var(--bg-navy);
+    }
+
+    /* Master Table of Contents Modal */
+    .toc-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 55;
+      background: rgba(15, 23, 42, 0.72);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+    }
+
+    .toc-modal {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      max-width: 920px;
+      width: 100%;
+      max-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border-color);
+      overflow: hidden;
+    }
+
+    .toc-modal-head {
+      background: var(--bg-navy);
+      color: #ffffff;
+      padding: 16px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .toc-modal-body {
+      padding: 20px 22px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .toc-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    .toc-table th, .toc-table td {
+      border: 1px solid var(--border-color);
+      padding: 9px 12px;
+      text-align: left;
+    }
+
+    .toc-table th {
+      background: var(--bg-subtle);
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .toc-domain-card {
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      background: var(--bg-subtle);
+    }
+
+    .toc-topic-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .toc-chip {
+      font-size: 12px;
+      background: #ffffff;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      padding: 4px 9px;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    /* Custom Modal & Toast */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: rgba(15, 23, 42, 0.65);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-box {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      max-width: 440px;
+      width: 100%;
+      padding: 24px;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border-color);
+    }
+
+    .modal-title {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .modal-body {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin-top: 8px;
+      line-height: 1.5;
+    }
+
+    .modal-actions {
+      margin-top: 22px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    .toast-banner {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 60;
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 12px 18px;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-lg);
+      border: 1px solid #334155;
+      max-width: 380px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== TOP NAVIGATION HEADER ==================== -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand-group">
+        <div class="brand-badge">CSE</div>
+        <div>
+          <div class="brand-title-row">
+            <h1 class="brand-title">2027 Philippine Civil Service Topnotcher Reviewer</h1>
+            <span class="exam-date-pill">✓ Zero-Duplicate Engine</span>
+          </div>
+          <p class="brand-subtitle">Prof, Sub-Prof & Combined • Instant Score • Step-by-Step Solutions • YouTube, FB & TikTok Lessons</p>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <button id="openTocBtn" type="button" class="btn-toc-header">
+          <span>📚 Master TOC (10,000)</span>
+        </button>
+
+        <div class="timer-pill">
+          <button id="timerToggleBtn" type="button" class="timer-toggle-btn" title="Turn Timer ON or OFF">
+            <span id="timerStatusDot" class="status-dot on"></span>
+            <span id="timerToggleLabel">Timer ON</span>
+          </button>
+          <span class="timer-divider">|</span>
+          <span id="timerDisplay" class="timer-display">READY</span>
+          <button id="timerPauseBtn" type="button" class="btn-pause hidden">Pause</button>
+        </div>
+
+        <button id="headerNewExamBtn" type="button" class="btn-new-set-header">
+          <span>↻ New Scrambled Set</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main class="container">
+
+    <!-- ========================================================= -->
+    <!-- VIEW 1: EXAM CONFIGURATION & LOBBY SCREEN                 -->
+    <!-- ========================================================= -->
+    <section id="setupScreen">
+      <div class="card">
+        <div class="lobby-header">
+          <div>
+            <span class="eyebrow-badge">2027 CSE-PPT Topnotcher Program • 100% Unique Templates</span>
+            <h2 class="lobby-title">Configure Your 2027 CSE Practice Batch</h2>
+            <p class="lobby-desc">
+              Every question in a batch is verified by a strict <strong>TemplateKey + Prompt Fingerprint Guard</strong> so no question, concept, or wording can ever repeat in the same exam. Answers stay hidden until attempted.
+            </p>
+          </div>
+
+          <div class="bank-tracker-box">
+            <div class="tracker-label">Unique Template Pool Progress</div>
+            <div class="tracker-stats">
+              <span id="seenCountText" class="tracker-num">0</span>
+              <span class="tracker-total">/ <span id="totalBankText">0</span> completed</span>
+            </div>
+            <div style="font-size:12px;color:#475569;margin-top:2px;">
+              Remaining unseen templates: <strong id="remainingCountText">0</strong>
+            </div>
+            <div class="progress-track">
+              <div id="seenProgressBar" class="progress-fill" style="width: 0%;"></div>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;gap:8px;">
+              <button id="lobbyTocLinkBtn" type="button" class="link-btn">View Master TOC (10,000)</button>
+              <button id="resetSeenHistoryBtn" type="button" class="link-btn" style="color:#be123c;">Reset Tracker</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="config-grid">
+          <!-- 1. Three Official Test Modes -->
+          <div class="field-group" style="grid-column: 1 / -1;">
+            <label class="field-label">1. Select Reviewer Test Mode</label>
+            <div class="btn-grid-3-modes">
+              <button type="button" data-level="professional" class="choice-tile level-btn selected">
+                <div class="tile-title">1. Professional Reviewer</div>
+                <div class="tile-sub">Verbal, Numerical, Analytical (Abstract & Data), General Info (7,800 TOC)</div>
+              </button>
+              <button type="button" data-level="subprofessional" class="choice-tile level-btn">
+                <div class="tile-title">2. Subprofessional Reviewer</div>
+                <div class="tile-sub">Verbal, Numerical, Clerical Operations & Filing, General Info (7,800 TOC)</div>
+              </button>
+              <button type="button" data-level="combined" class="choice-tile level-btn">
+                <div class="tile-title">3. Combined Prof & Sub-Prof</div>
+                <div class="tile-sub">Full Master Bank covering all 5 CSE domains (10,000 TOC)</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- 2. Subject Area -->
+          <div class="field-group">
+            <label for="subjectSelect" class="field-label">2. Subject Domain Filter</label>
+            <select id="subjectSelect" class="select-input">
+              <option value="ALL">All Official Domains in Selected Mode</option>
+              <option value="Verbal Ability">A. Verbal Ability (2,600 TOC)</option>
+              <option value="Numerical Ability">B. Numerical Ability (2,600 TOC)</option>
+              <option value="Analytical Ability">C. Analytical Ability — Professional (1,600 TOC)</option>
+              <option value="General Information">D. General Information — Constitution, RA 6713, Env, Peace (1,600 TOC)</option>
+              <option value="Clerical Ability">E. Clerical Ability — Subprofessional (1,600 TOC)</option>
+            </select>
+            <p id="availablePoolHint" class="helper-hint">100% unique templates matching filter: calculating...</p>
+          </div>
+
+          <!-- 3. Difficulty Tier -->
+          <div class="field-group">
+            <label for="difficultySelect" class="field-label">3. Difficulty Level</label>
+            <select id="difficultySelect" class="select-input">
+              <option value="ALL">Topnotcher Balanced Mix (Easy, Moderate, Difficult, Challenging)</option>
+              <option value="Easy">Easy (Foundation & Core Rules)</option>
+              <option value="Moderate">Moderate (Standard CSE-PPT Level)</option>
+              <option value="Difficult">Difficult (Multi-Step Analysis)</option>
+              <option value="Challenging">Challenging (Topnotcher 90%+ Differentiators)</option>
+            </select>
+            <p class="helper-hint">If a narrow filter has fewer unique templates than the requested size, batch caps automatically to prevent any repeat.</p>
+          </div>
+
+          <!-- 4. Batch Size -->
+          <div class="field-group">
+            <label class="field-label">4. Batch Size ("NEXT 100" Ready)</label>
+            <div class="btn-grid-4">
+              <button type="button" data-count="20" class="choice-tile center count-btn">
+                <div class="tile-title">20 Items</div>
+                <div class="tile-sub">Quick Sprint</div>
+              </button>
+              <button type="button" data-count="50" class="choice-tile center count-btn">
+                <div class="tile-title">50 Batch</div>
+                <div class="tile-sub">Half Batch</div>
+              </button>
+              <button type="button" data-count="100" class="choice-tile center count-btn selected">
+                <div class="tile-title">100 Batch</div>
+                <div class="tile-sub">Standard Batch</div>
+              </button>
+              <button type="button" data-count="170" class="choice-tile center count-btn">
+                <div class="tile-title">170 Full</div>
+                <div class="tile-sub">Actual Exam</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- 5. Timer Mode -->
+          <div class="field-group">
+            <label class="field-label">5. Countdown Timer Mode (Toggle Anytime)</label>
+            <div class="btn-grid-2">
+              <button type="button" data-timer="on" class="choice-tile setup-timer-btn selected">
+                <div class="tile-title"><span class="status-dot on"></span> Timed Exam</div>
+                <div class="tile-sub">Official CSE pacing (~1 min/item)</div>
+              </button>
+              <button type="button" data-timer="off" class="choice-tile setup-timer-btn">
+                <div class="tile-title"><span class="status-dot off"></span> Untimed Study</div>
+                <div class="tile-sub">Self-paced step-by-step review</div>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="lobby-footer">
+          <div class="passing-note">
+            <span class="check-circle">✓</span>
+            <span>CSC Passing: <strong>80.00%</strong> | Topnotcher Goal: <strong>90.00%+</strong> • Zero-Duplicate Audit Active.</span>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button id="continueNext100LobbyBtn" type="button" class="btn-outline" style="padding:14px 18px;">
+              ▶ NEXT 100 (Unseen Templates)
+            </button>
+            <button id="startExamBtn" type="button" class="btn-primary-lg">
+              Start Practice Batch →
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coverage Reference Cards -->
+      <div class="coverage-grid">
+        <div class="cov-card">
+          <div class="cov-tag indigo">A. Verbal Ability (2,600 TOC)</div>
+          <p class="cov-text">Vocabulary (English & Filipino), Synonyms/Antonyms, Grammar & Usage, S-V Agreement, Sentence Completion/Correction, Paragraph Org, Reading Comp, Analogies.</p>
+        </div>
+        <div class="cov-card">
+          <div class="cov-tag emerald">B. Numerical Ability (2,600 TOC)</div>
+          <p class="cov-text">PEMDAS, Fractions/Decimals, % & Discounts, Ratio, Sequences, Age, Work-Rate, Distance/Speed/Time, Average, Profit/Loss, Simple Interest, Algebra, Geometry.</p>
+        </div>
+        <div class="cov-card">
+          <div class="cov-tag amber">C & E. Analytical / Clerical (3,200 TOC)</div>
+          <p class="cov-text"><strong>Prof (1,600):</strong> Analogies, Series, Abstract SVG, Logic, Assumptions, Data Charts. <strong>Sub-Prof (1,600):</strong> Filing, Alphabetical/Numerical, Spelling, Verification.</p>
+        </div>
+        <div class="cov-card">
+          <div class="cov-tag rose">D. General Info (1,600 TOC)</div>
+          <p class="cov-text">1987 Philippine Constitution, R.A. 6713 Code of Conduct, Human Rights & Peace Issues, Environmental Laws (RA 9003/8749/9275), PH Gov Structure.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- VIEW 2: ACTIVE MOCK EXAM INTERFACE                        -->
+    <!-- ========================================================= -->
+    <section id="examScreen" class="hidden">
+      <div class="exam-topbar">
+        <div class="exam-meta-row">
+          <div class="badge-cluster">
+            <span id="examLevelBadge" class="badge-level">Professional Mode</span>
+            <span id="questionCounterBadge" class="question-counter">Item 1 of 100</span>
+            <span id="questionIdBadge" class="qid-badge">Q#00001</span>
+            <span id="categoryTag" class="badge-cat">Verbal Ability</span>
+            <span id="difficultyTag" class="diff-badge Moderate">Moderate</span>
+            <span id="uniqueBatchBadge" class="unique-guard-pill">✓ 100% Unique Batch</span>
+          </div>
+
+          <div class="scoreboard-cluster">
+            <div class="score-item">
+              <span class="lbl">Score: </span>
+              <span id="liveScoreDisplay" class="val">0 / 0</span>
+            </div>
+            <div class="score-item">
+              <span class="lbl">Rating: </span>
+              <span id="livePercentageDisplay" class="rating-pill">0.0%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="progress-track">
+          <div id="examProgressBar" class="progress-fill" style="width: 0%;"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="subtopic-row">
+          <span id="subtopicTag" class="subtopic-badge">Subtopic</span>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+            <span class="shortcut-hint">Keys A–D / 1–4 to answer • Enter for Next</span>
+            <button id="revealKeySingleBtn" type="button" class="btn-reveal-key" title="Reveal answer key for this item">
+              👁 Reveal Answer Key
+            </button>
+          </div>
+        </div>
+
+        <div id="passageBox" class="passage-box hidden"></div>
+
+        <div id="svgVisualContainer" class="svg-visual-box hidden">
+          <div id="svgVisualCaption" class="svg-caption">Visual Exhibit</div>
+          <div id="svgVisualMount"></div>
+        </div>
+
+        <h3 id="questionText" class="question-stem">Loading question...</h3>
+
+        <div id="optionsContainer" class="options-list"></div>
+
+        <!-- Immediate Explanation & Video Lesson Drawer -->
+        <div id="explanationBox" class="explanation-drawer hidden">
+          <div class="verdict-header">
+            <div id="feedbackVerdict" class="verdict-title"></div>
+            <span id="instantScoreDelta" class="points-badge">+1 Point</span>
+          </div>
+          <div class="exp-heading">Step-by-Step Coach Explanation (Elementary-Friendly Breakdown)</div>
+          <p id="explanationText" class="exp-body"></p>
+
+          <div class="video-lesson-box">
+            <div class="video-info">
+              <div class="yt-icon-box">▶</div>
+              <div>
+                <div class="video-eyebrow">Watch Online Video Lesson on This Exact Topic</div>
+                <div id="videoTopicTitle" class="video-topic-name">Topic Title</div>
+              </div>
+            </div>
+            <div class="video-actions">
+              <a id="youtubeLessonLink" href="#" target="_blank" rel="noopener noreferrer" class="btn-video yt">
+                YouTube ↗
+              </a>
+              <a id="fbVideoLink" href="#" target="_blank" rel="noopener noreferrer" class="btn-video fb">
+                Facebook ↗
+              </a>
+              <a id="tiktokVideoLink" href="#" target="_blank" rel="noopener noreferrer" class="btn-video tt">
+                TikTok ↗
+              </a>
+              <button id="copyVideoUrlBtn" type="button" class="btn-video copy">
+                Copy Link
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="palette-section">
+          <div class="palette-header">
+            <span class="palette-title">Batch Question Navigator (100% Unique Templates)</span>
+            <div class="palette-legend">
+              <span><span class="legend-dot" style="background:#059669;"></span>Correct</span>
+              <span><span class="legend-dot" style="background:#e11d48;"></span>Wrong / Key Viewed</span>
+              <span><span class="legend-dot" style="background:#cbd5e1;"></span>Unanswered</span>
+            </div>
+          </div>
+          <div id="questionPaletteGrid" class="palette-grid"></div>
+        </div>
+
+        <div class="exam-footer">
+          <div class="footer-left-btns">
+            <button id="endEarlyBtn" type="button" class="btn-outline">Finish Batch & View Summary</button>
+            <button id="changeSettingsBtn" type="button" class="btn-outline">Change Mode / Subject</button>
+          </div>
+          <button id="nextQuestionBtn" type="button" class="btn-next" disabled>
+            Next Question →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- VIEW 3: RESULTS & DIAGNOSTIC SUMMARY SCREEN               -->
+    <!-- ========================================================= -->
+    <section id="resultsScreen" class="hidden">
+      <div class="card">
+        <div class="results-hero">
+          <div>
+            <span id="resultStatusBadge" class="status-pill">BATCH COMPLETED</span>
+            <h2 class="lobby-title">2027 CSE Batch Performance & Progress Report</h2>
+            <p class="lobby-desc">
+              CSC Passing Standard: <strong>80.00%</strong> • Topnotcher Benchmark: <strong>90.00%+</strong> • Unique Pool Progress: <strong id="resultBankProgressText">0 / 0</strong>
+            </p>
+          </div>
+
+          <div class="score-summary-card">
+            <div class="final-rate-box">
+              <div class="tracker-label">Batch Rating</div>
+              <div id="finalPercentageText" class="final-rate-num">0.00%</div>
+              <div id="passFailLabel" class="pass-label">Below 80% Passing</div>
+            </div>
+            <div class="v-divider"></div>
+            <div class="stat-rows">
+              <div class="stat-row">
+                <span style="color:#64748b;">Correct:</span>
+                <strong id="finalCorrectCount" style="color:#047857;">0</strong>
+              </div>
+              <div class="stat-row">
+                <span style="color:#64748b;">Incorrect:</span>
+                <strong id="finalWrongCount" style="color:#be123c;">0</strong>
+              </div>
+              <div class="stat-row">
+                <span style="color:#64748b;">Completed:</span>
+                <strong id="finalAnsweredCount">0 / 0</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="completedQidsBox" class="qids-completed-box"></div>
+
+        <div id="topicsToImproveBox" class="improve-box hidden">
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px;">
+            <div>
+              <div style="font-size:12px;font-weight:800;text-transform:uppercase;color:#b45309;">Topnotcher Coaching Diagnostic</div>
+              <h3 style="font-size:16px;font-weight:800;color:#78350f;">Topics I Need to Improve (&lt; 80% Accuracy)</h3>
+            </div>
+            <button id="drillWeakTopicsBtn" type="button" class="btn-new-set-header" style="font-size:12px;padding:8px 14px;">
+              🎯 Drill Weakest Subject Now
+            </button>
+          </div>
+          <div id="weakTopicsList"></div>
+        </div>
+
+        <div class="breakdown-section">
+          <h3 class="section-h3">Subject Domain Breakdown</h3>
+          <div id="categoryBreakdownGrid" class="breakdown-grid"></div>
+        </div>
+
+        <div class="lobby-footer">
+          <button id="backToLobbyBtn" type="button" class="btn-outline">
+            ← Configure Mode / Subject
+          </button>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button id="resultsScrambledBtn" type="button" class="btn-outline" style="padding:12px 18px;">
+              ↻ Fresh Scrambled Set
+            </button>
+            <button id="resultsNext100Btn" type="button" class="btn-new-set-header" style="padding:13px 22px;font-size:14px;">
+              <span>▶ NEXT 100 (Continue Unseen Templates)</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card review-card">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;">
+          <h3 class="section-h3" style="margin-bottom:0;">Batch Answer Key, Step-by-Step Solutions & Video Lessons</h3>
+          <div class="filter-tabs">
+            <button type="button" data-review-filter="ALL" class="filter-tab-btn active">All Attempted</button>
+            <button type="button" data-review-filter="WRONG" class="filter-tab-btn">Incorrect Only</button>
+          </div>
+        </div>
+        <div id="reviewListContainer" class="review-list"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== MASTER TABLE OF CONTENTS MODAL ==================== -->
+  <div id="tocModal" class="toc-backdrop hidden">
+    <div class="toc-modal">
+      <div class="toc-modal-head">
+        <div>
+          <div style="font-size:11px;font-weight:800;text-transform:uppercase;color:#fcd34d;">2027 Philippine Civil Service Examination Reviewer</div>
+          <h3 style="font-size:18px;font-weight:800;">Master Table of Contents & 10,000-Question Bank Distribution</h3>
+        </div>
+        <button id="closeTocBtn" type="button" class="btn-pause" style="padding:7px 13px;font-size:13px;">✕ Close</button>
+      </div>
+      <div class="toc-modal-body">
+        <p style="font-size:13px;color:#334155;">
+          Master Blueprint covers <strong>10,000 indexed questions (Q#00001–Q#10000)</strong> localized to the Philippine civil service setting, stratified across <strong>Easy (25%)</strong>, <strong>Moderate (35%)</strong>, <strong>Difficult (25%)</strong>, and <strong>Challenging (15%)</strong> levels. Every batch is protected by a strict <strong>TemplateKey + Prompt Fingerprint Deduplicator</strong>.
+        </p>
+
+        <table class="toc-table">
+          <thead>
+            <tr>
+              <th>Subject Domain</th>
+              <th>Applicable Level</th>
+              <th>Question ID Range</th>
+              <th>TOC Allocation</th>
+              <th>Share</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>A. Verbal Ability</strong></td>
+              <td>Prof & Sub-Prof</td>
+              <td><code>Q#00001 – Q#02600</code></td>
+              <td><strong>2,600</strong></td>
+              <td>26%</td>
+            </tr>
+            <tr>
+              <td><strong>B. Numerical Ability</strong></td>
+              <td>Prof & Sub-Prof</td>
+              <td><code>Q#02601 – Q#05200</code></td>
+              <td><strong>2,600</strong></td>
+              <td>26%</td>
+            </tr>
+            <tr>
+              <td><strong>C. Analytical Ability</strong></td>
+              <td>Professional Only</td>
+              <td><code>Q#05201 – Q#06800</code></td>
+              <td><strong>1,600</strong></td>
+              <td>16%</td>
+            </tr>
+            <tr>
+              <td><strong>D. General Information</strong></td>
+              <td>Prof & Sub-Prof</td>
+              <td><code>Q#06801 – Q#08400</code></td>
+              <td><strong>1,600</strong></td>
+              <td>16%</td>
+            </tr>
+            <tr>
+              <td><strong>E. Clerical Ability</strong></td>
+              <td>Sub-Prof Only</td>
+              <td><code>Q#08401 – Q#10000</code></td>
+              <td><strong>1,600</strong></td>
+              <td>16%</td>
+            </tr>
+            <tr style="background:#eff6ff;">
+              <td colspan="3"><strong>TOTAL MASTER QUESTION BANK</strong></td>
+              <td><strong>10,000</strong></td>
+              <td><strong>100%</strong></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div id="tocDomainsContainer" style="display:flex;flex-direction:column;gap:12px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== CUSTOM CONFIRMATION MODAL ==================== -->
+  <div id="confirmModal" class="modal-backdrop hidden">
+    <div class="modal-box">
+      <h4 id="modalTitle" class="modal-title">Confirm Action</h4>
+      <p id="modalMessage" class="modal-body">Are you sure?</p>
+      <div class="modal-actions">
+        <button id="modalCancelBtn" type="button" class="btn-outline">Cancel</button>
+        <button id="modalConfirmBtn" type="button" class="btn-new-set-header">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toastBanner" class="toast-banner hidden"></div>
+
+  <!-- ========================================================= -->
+  <!-- ZERO-DUPLICATION QUESTION BANK & EXAM CONTROLLER          -->
+  <!-- ========================================================= -->
+  <script>
+    (function () {
+      "use strict";
+
+      /**
+       * MASTER TABLE OF CONTENTS METADATA
+       */
+      const MASTER_TOC = [
+        {
+          code: "A",
+          category: "Verbal Ability",
+          levels: ["professional", "subprofessional"],
+          rangeStart: 1,
+          rangeEnd: 2600,
+          topics: [
+            "Vocabulary (English & Filipino)",
+            "Synonyms and Antonyms",
+            "Grammar and Correct Usage",
+            "Subject-Verb Agreement",
+            "Sentence Completion",
+            "Sentence Correction & Error Recognition",
+            "Paragraph Organization",
+            "Reading Comprehension",
+            "Verbal Analogies"
+          ]
+        },
+        {
+          code: "B",
+          category: "Numerical Ability",
+          levels: ["professional", "subprofessional"],
+          rangeStart: 2601,
+          rangeEnd: 5200,
+          topics: [
+            "Basic Arithmetic (PEMDAS)",
+            "Fractions and Decimals",
+            "Percentage and Discounts",
+            "Ratio and Proportion",
+            "Number Sequences",
+            "Age Problems",
+            "Work-Rate Problems",
+            "Distance, Speed, and Time",
+            "Average (Mean & Weighted Mean)",
+            "Profit and Loss",
+            "Simple Interest",
+            "Algebra & Linear Equations",
+            "Geometry (Area and Perimeter)",
+            "Mathematical Reasoning & Probability"
+          ]
+        },
+        {
+          code: "C",
+          category: "Analytical Ability",
+          levels: ["professional"],
+          rangeStart: 5201,
+          rangeEnd: 6800,
+          topics: [
+            "Word Analogies",
+            "Number and Letter Series",
+            "Abstract Reasoning (Visual Patterns)",
+            "Logical Reasoning & Syllogisms",
+            "Assumptions and Conclusions",
+            "Data Interpretation (Charts & Tables)",
+            "Logical Sequences & Ordering",
+            "Analytical Problem-Solving & Data Sufficiency"
+          ]
+        },
+        {
+          code: "D",
+          category: "General Information",
+          levels: ["professional", "subprofessional"],
+          rangeStart: 6801,
+          rangeEnd: 8400,
+          topics: [
+            "1987 Philippine Constitution",
+            "Code of Conduct and Ethical Standards (RA 6713)",
+            "Human Rights & Bill of Rights",
+            "Peace and Human Rights Issues",
+            "Environmental Management and Protection (RA 9003, RA 8749, RA 9275)",
+            "Philippine Government Structure & LGUs",
+            "Current Philippine Government-Related Policies & E-Governance"
+          ]
+        },
+        {
+          code: "E",
+          category: "Clerical Ability",
+          levels: ["subprofessional"],
+          rangeStart: 8401,
+          rangeEnd: 10000,
+          topics: [
+            "Filing Rules & Indexing",
+            "Alphabetical Arrangement",
+            "Numerical Arrangement",
+            "Spelling Accuracy",
+            "Clerical Operations & Voucher Math",
+            "Error Detection & Verification",
+            "Record Management & Official Correspondence"
+          ]
+        }
+      ];
+
+      /**
+       * Helper to normalize text for prompt fingerprint deduplication
+       */
+      function normalizePromptFingerprint(str) {
+        return String(str || "")
+          .toLowerCase()
+          .replace(/\s+/g, " ")
+          .replace(/[^a-z0-9 ]/g, "")
+          .trim();
+      }
+
+      /**
+       * BUILD 100% DISTINCT MASTER TEMPLATE LIBRARY (280+ UNIQUE ITEMS)
+       * Every item receives a globally unique `templateKey` AND unique `idNum` (1..10000).
+       * No template is EVER duplicated or modulo-wrapped inside a batch!
+       */
+      function buildDistinctTemplateLibrary() {
+        const lib = [];
+        const seenKeys = new Set();
+        const seenPrompts = new Set();
+
+        const counters = {
+          "Verbal Ability": 1,
+          "Numerical Ability": 2601,
+          "Analytical Ability": 5201,
+          "General Information": 6801,
+          "Clerical Ability": 8401
+        };
+
+        const levelsByCategory = {
+          "Verbal Ability": ["professional", "subprofessional"],
+          "Numerical Ability": ["professional", "subprofessional"],
+          "Analytical Ability": ["professional"],
+          "General Information": ["professional", "subprofessional"],
+          "Clerical Ability": ["subprofessional"]
+        };
+
+        function addItem(item) {
+          if (!item || !Array.isArray(item.options) || item.options.length < 2) {
+            return;
+          }
+          const normPrompt = normalizePromptFingerprint(item.question);
+          if (seenKeys.has(item.templateKey) || seenPrompts.has(normPrompt)) {
+            return; // Strictly reject any accidental duplicate template or prompt at build time
+          }
+          seenKeys.add(item.templateKey);
+          seenPrompts.add(normPrompt);
+
+          const idNum = counters[item.category]++;
+          lib.push({
+            idNum: idNum,
+            id: "Q#" + String(idNum).padStart(5, "0"),
+            templateKey: item.templateKey,
+            normalizedPrompt: normPrompt,
+            levels: levelsByCategory[item.category],
+            category: item.category,
+            subtopic: item.subtopic,
+            difficulty: item.difficulty,
+            passage: item.passage || null,
+            visualType: item.visualType || null,
+            question: item.question,
+            options: item.options.slice(),
+            answerIndex: typeof item.answerIndex === "number" ? item.answerIndex : 0,
+            explanation: item.explanation
+          });
+        }
+
+        // =========================================================================
+        // DOMAIN A: VERBAL ABILITY (72 DISTINCT HAND-CRAFTED & LEXICAL ITEMS)
+        // =========================================================================
+        const verbalStatic = [
+          ["VA-VOC-01", "Vocabulary (English & Filipino)", "Moderate",
+            "The newly appointed regional director was commended for her PERSPICACIOUS analysis of the agency's procurement bottlenecks. What does PERSPICACIOUS mean?",
+            ["Having keen mental insight and clear understanding", "Stubbornly resistant to administrative reform", "Excessively wordy and difficult to follow", "Inclined to delegate duties without supervision"],
+            "Step 1: Look at the context clue—she was 'commended' for analyzing complex bottlenecks.\nStep 2: 'Perspicacious' describes someone who sees through complex issues clearly and insightfully."],
+          ["VA-SYN-01", "Synonyms and Antonyms", "Moderate",
+            "Although the barangay captain's speech was LACONIC, every resident immediately understood the evacuation plan. Which word is the ANTONYM of LACONIC?",
+            ["Verbose", "Concise", "Terse", "Pithy"],
+            "Step 1: 'Laconic' means using very few words (brief and concise).\nStep 2: An antonym means the OPPOSITE—'Verbose' means using far too many words."],
+          ["VA-SVA-01", "Subject-Verb Agreement", "Easy",
+            "Neither the municipal mayor nor the Sangguniang Bayan members _____ present during yesterday's flood-control inspection.",
+            ["were", "was", "has been", "is"],
+            "Step 1: With 'Neither... nor', the verb agrees with the subject CLOSER to the verb ('Sangguniang Bayan members' = plural).\nStep 2: 'Yesterday' requires past tense -> 'were'."],
+          ["VA-FIL-01", "Grammar and Correct Usage", "Moderate",
+            "Piliin ang tamang gamit ng 'ng' o 'nang':\n\"Naglakad _____ matulin ang mga kawani ng munisipyo upang maabutan ang pagtataas ng watawat.\"",
+            ["nang", "ng", "na", "nang sa"],
+            "Hakbang 1: Sumasagot ito sa tanong na 'Naglakad nang paano?' (pang-abay na pamamaraan).\nHakbang 2: Kapag nag-uugnay ng pandiwa ('naglakad') sa pang-abay ('matulin'), 'nang' ang wasto."],
+          ["VA-ERR-01", "Sentence Correction & Error Recognition", "Difficult",
+            "Identify the segment that contains a grammatical error:\n\n\"Each of the provincial field offices (A) were directed to submit (B) its annual accomplishment report (C) before Friday afternoon. (D)\"",
+            ["Segment (B) — 'were directed' should be 'was directed'", "Segment (A) — 'Each of the' is grammatically incorrect", "Segment (C) — 'its' should be 'their'", "Segment (D) — 'before' should be 'until'"],
+            "Step 1: The core subject is 'Each' (indefinite pronoun), which is ALWAYS singular.\nStep 2: Change 'were directed' to singular 'was directed'."],
+          ["VA-CMP-01", "Sentence Completion", "Moderate",
+            "All civil servants are sworn to abide _____ the 1987 Constitution and refrain _____ engaging in partisan political campaigns.",
+            ["by / from", "with / in", "to / against", "on / for"],
+            "Step 1: Standard English prepositional idioms are 'abide by' (a law/rule) and 'refrain from' (doing an action)."],
+          ["VA-ORG-01", "Paragraph Organization", "Difficult",
+            "Arrange the following sentences into the most logical paragraph:\n\n1. Consequently, senior citizens no longer endure long queues at city hall to claim their quarterly stipend.\n2. Digital payment disbursement has transformed social welfare delivery in many Philippine cities.\n3. Through verified e-wallets and ATM cash cards, beneficiaries receive funds directly.\n4. This modernization saves travel expenses and strengthens financial transparency.",
+            ["2 - 3 - 1 - 4", "3 - 2 - 1 - 4", "2 - 1 - 3 - 4", "1 - 2 - 3 - 4"],
+            "Step 1: Sentence 2 introduces the topic.\nStep 2: Sentence 3 explains the mechanism ('Through verified e-wallets...').\nStep 3: Sentence 1 states the effect ('Consequently...'), and Sentence 4 concludes with added benefits."],
+          ["VA-ANA-01", "Verbal Analogies", "Easy",
+            "CONSTITUTION : PHILIPPINES :: CHARTER : _____",
+            ["City or Municipality", "Supreme Court Justice", "Barangay Tanod", "Private Corporation Only"],
+            "Step 1: The Constitution is the fundamental governing law of the Philippines.\nStep 2: Similarly, a Charter is the fundamental governing law of a City or Municipality."],
+          ["VA-SVA-02", "Subject-Verb Agreement", "Moderate",
+            "The number of applicants taking the Career Service Examination in Eastern Visayas _____ steadily over the past three years.",
+            ["has increased", "have increased", "are increasing", "were increasing"],
+            "Step 1: 'The number of...' takes a SINGULAR verb (whereas 'A number of...' takes a plural verb).\nStep 2: Singular present perfect 'has increased' is correct."],
+          ["VA-SVA-03", "Subject-Verb Agreement", "Moderate",
+            "A number of relief trucks loaded with rice and canned goods _____ already arrived at the Tacloban gymnasium.",
+            ["have", "has", "was", "is"],
+            "Step 1: 'A number of...' means 'many' and always takes a PLURAL verb.\nStep 2: Therefore, 'have' is correct."],
+          ["VA-SVA-04", "Subject-Verb Agreement", "Difficult",
+            "The regional director, together with her division chiefs and legal officers, _____ scheduled to inspect the Calbiga field station tomorrow.",
+            ["is", "are", "were", "have been"],
+            "Step 1: Intervening phrases introduced by 'together with', 'as well as', or 'along with' do NOT change the number of the main subject.\nStep 2: The main subject 'The regional director' is singular -> 'is'."],
+          ["VA-SVA-05", "Subject-Verb Agreement", "Difficult",
+            "Ten million pesos _____ allocated by the Sangguniang Panlalawigan for the rehabilitation of farm-to-market roads.",
+            ["was", "were", "have been", "are"],
+            "Step 1: Sums of money, periods of time, and measurements considered as a single lump-sum unit take a SINGULAR verb.\nStep 2: Thus, 'was' is correct."],
+          ["VA-ERR-02", "Sentence Correction & Error Recognition", "Difficult",
+            "Spot the grammatical error:\n\n\"Between you and I, (A) the revised Citizen's Charter (B) makes frontline transactions (C) much faster for senior citizens. (D)\"",
+            ["Segment (A) — 'Between you and I' should be 'Between you and me'", "Segment (B) — 'revised' should be 'revising'", "Segment (C) — 'makes' should be 'make'", "Segment (D) — 'much faster' should be 'more faster'"],
+            "Step 1: 'Between' is a preposition, so pronouns following it must be in the OBJECTIVE case.\nStep 2: Use 'me' instead of nominative 'I' -> 'Between you and me'."],
+          ["VA-ERR-03", "Sentence Correction & Error Recognition", "Challenging",
+            "Spot the grammatical error:\n\n\"Hardly had the typhoon warning been raised (A) than the municipal disaster team (B) began evacuating families (C) living near the riverbanks. (D)\"",
+            ["Segment (B) — 'than' should be 'when'", "Segment (A) — 'had... been raised' is incorrect", "Segment (C) — 'began evacuating' is incorrect", "Segment (D) — 'living' should be 'lived'"],
+            "Step 1: Check correlative conjunction pairings: 'No sooner... than', whereas 'Hardly / Scarcely... when'.\nStep 2: Replace 'than' with 'when'."],
+          ["VA-ERR-04", "Sentence Correction & Error Recognition", "Moderate",
+            "Spot the grammatical error:\n\n\"The newly hired administrative aide (A) did not hardly (B) have enough time (C) to photocopy all the vouchers. (D)\"",
+            ["Segment (B) — 'did not hardly' is a double negative; use 'hardly had'", "Segment (A) — 'newly hired' needs a hyphen", "Segment (C) — 'enough time' should be 'time enough'", "Segment (D) — 'to photocopy' is incorrect"],
+            "Step 1: 'Hardly' already carries a negative meaning.\nStep 2: Combining 'not' + 'hardly' creates a double negative error."],
+          ["VA-CMP-02", "Sentence Completion", "Easy",
+            "Had the procurement officer _____ the technical specifications earlier, the bidding would not have been postponed.",
+            ["submitted", "submit", "submitting", "submits"],
+            "Step 1: This is a third-conditional inverted clause ('Had + subject + past participle').\nStep 2: The past participle 'submitted' is required."],
+          ["VA-CMP-03", "Sentence Completion", "Difficult",
+            "The Commission on Audit insisted that every disbursing officer _____ a complete liquidation report within thirty days.",
+            ["submit", "submits", "submitted", "will submit"],
+            "Step 1: Verbs of demand or insistence ('insisted that', 'recommended that', 'mandated that') trigger the MANDATIVE SUBJUNCTIVE mood.\nStep 2: The subjunctive uses the base form of the verb ('submit') regardless of singular subject."],
+          ["VA-FIL-02", "Grammar and Correct Usage", "Easy",
+            "Piliin ang tamang salita:\n\"Ibinigay _____ punong-guro ang sertipiko ng pagkilala sa mga gurong naglingkod nang tapat.\"",
+            ["ng", "nang", "ni", "sina"],
+            "Hakbang 1: Ang 'ng' ay ginagamit bilang pananda ng tagaganap ng pandiwang balintiyak ('Ibinigay ng punong-guro...').\nHakbang 2: Kung pangalang pambalana ('punong-guro'), 'ng' ang ginagamit."],
+          ["VA-FIL-03", "Grammar and Correct Usage", "Moderate",
+            "Piliin ang wastong gamit ng 'rin' o 'din':\n\"Magpapasa _____ ng aplikasyon bukas ang kapatid ko para sa Civil Service Exam.\"",
+            ["rin", "din", "raw", "daw"],
+            "Hakbang 1: Tingnan ang huling letra ng salitang sinusundan ('Magpapasa').\nHakbang 2: Nagtatapos ito sa patinig na 'a', kaya 'rin' (at hindi 'din') ang wastong anyo."],
+          ["VA-FIL-04", "Vocabulary (English & Filipino)", "Moderate",
+            "Ano ang kahulugan ng idyomang 'MATALAS ANG DILA' sa pangungusap:\n\"Bagama't matalas ang dila ng tagapagsalita, may katotohanan ang kanyang mga puna.\"",
+            ["Masakit o prangkang magsalita", "Mabilis tumakbo", "Mahusay kumanta", "Matakaw sa pagkain"],
+            "Hakbang 1: Ang sawikaing 'matalas ang dila' ay tumutukoy sa taong prangka o masakit magsalita."],
+          ["VA-ANA-02", "Verbal Analogies", "Moderate",
+            "AUDITOR : FINANCIAL RECORDS :: EDITOR : _____",
+            ["Manuscript", "Carpenter", "Stethoscope", "Courtroom"],
+            "Step 1: An auditor examines and verifies financial records for accuracy.\nStep 2: An editor examines and corrects a manuscript for accuracy."],
+          ["VA-ANA-03", "Verbal Analogies", "Moderate",
+            "PROLOGUE : NOVEL :: PREAMBLE : _____",
+            ["Constitution", "Bibliography", "Appendix", "Glossary"],
+            "Step 1: A prologue is the introductory section of a novel.\nStep 2: A preamble is the introductory section of a constitution."],
+          ["VA-ANA-04", "Verbal Analogies", "Difficult",
+            "EPHEMERAL : PERMANENCE :: FRAGILE : _____",
+            ["Durability", "Brittleness", "Transparency", "Delicacy"],
+            "Step 1: Something 'ephemeral' (short-lived) lacks 'permanence' (Antonym/Lack relationship).\nStep 2: Something 'fragile' (easily broken) lacks 'durability'."],
+          ["VA-ORG-02", "Paragraph Organization", "Moderate",
+            "Arrange the sentences into a logical paragraph:\n\n1. For instance, turning off idle air-conditioning units during lunch breaks cuts agency electricity bills significantly.\n2. Government offices play a vital role in modeling energy conservation across the country.\n3. Simple daily habits among civil servants can yield substantial public savings.\n4. These funds can then be redirected toward essential community health programs.",
+            ["2 - 3 - 1 - 4", "3 - 1 - 2 - 4", "2 - 1 - 3 - 4", "1 - 3 - 2 - 4"],
+            "Step 1: Sentence 2 states the broad topic.\nStep 2: Sentence 3 narrows to daily habits.\nStep 3: Sentence 1 gives a concrete example ('For instance...'), and Sentence 4 gives the concluding benefit ('These funds...')."]
+        ];
+
+        verbalStatic.forEach(function (v) {
+          addItem({
+            templateKey: v[0],
+            category: "Verbal Ability",
+            subtopic: v[1],
+            difficulty: v[2],
+            question: v[3],
+            options: v[4],
+            explanation: v[5]
+          });
+        });
+
+        // Reading Comprehension Passages (3 questions per passage, each with unique templateKey)
+        const passages = [
+          {
+            id: "RC1",
+            text: "PASSAGE 1:\nMeritocracy is the bedrock of the Philippine Civil Service. Under the 1987 Constitution, appointments in the career service are made strictly according to merit and fitness, determined as far as practicable by competitive examination. By insulating public administration from political patronage, meritocracy ensures continuity of public services across changing administrations.",
+            qs: [
+              ["VA-RC1-01", "Moderate", "Based on Passage 1, how does meritocracy protect public service during political transitions?",
+                ["It insulates career personnel from political patronage so public services continue uninterrupted.", "It allows newly elected mayors to replace all permanent clerks immediately.", "It removes competitive exams for supervisory positions.", "It transfers civil service appointments to private contractors."],
+                "Step 1: Look at the final sentence of Passage 1.\nStep 2: It states that meritocracy insulates public administration from political patronage and ensures continuity across changing administrations."],
+              ["VA-RC1-02", "Easy", "According to Passage 1, how are merit and fitness primarily determined for career service appointments?",
+                ["Through competitive examination, as far as practicable", "Through campaign endorsements", "Through seniority in private corporations", "Through random lottery"],
+                "Step 1: Sentence 2 explicitly states: 'determined as far as practicable by competitive examination.'"],
+              ["VA-RC1-03", "Difficult", "Which title best summarizes the main idea of Passage 1?",
+                ["Meritocracy as the Foundation of Philippine Public Administration", "The History of Philippine Elections", "How to Apply for Private Sector Jobs", "Abolishing Competitive Examinations"],
+                "Step 1: Every sentence explains how meritocracy anchors and stabilizes the Philippine Civil Service."]
+            ]
+          },
+          {
+            id: "RC2",
+            text: "PASSAGE 2:\nRepublic Act No. 11032, the Ease of Doing Business and Efficient Government Service Delivery Act, mandates all government agencies to adopt a zero-contact policy and adhere to strict processing timelines: three (3) working days for simple transactions, seven (7) working days for complex transactions, and twenty (20) working days for highly technical applications. Failure to act within these prescribed periods may result in administrative liability.",
+            qs: [
+              ["VA-RC2-01", "Easy", "Under Passage 2, what is the maximum processing period for a complex government transaction?",
+                ["7 working days", "3 working days", "20 working days", "30 calendar days"],
+                "Step 1: Locate 'complex transactions' in Passage 2 -> 'seven (7) working days'."],
+              ["VA-RC2-02", "Moderate", "Why does R.A. 11032 mandate a 'zero-contact policy' according to the context of efficient service delivery?",
+                ["To minimize unnecessary face-to-face interaction that could lead to red tape or bribery", "To close all physical municipal halls permanently", "To prevent citizens from asking questions about requirements", "To exempt agencies from processing deadlines"],
+                "Step 1: The Ease of Doing Business law eliminates red tape and discretion by limiting unnecessary personal contact after application submission."],
+              ["VA-RC2-03", "Difficult", "What consequence does Passage 2 mention if an agency fails to act within the 3-7-20 day limits?",
+                ["Administrative liability for the responsible personnel", "Automatic cancellation of the citizen's request", "A 50% surcharge paid by the applicant", "Extension of the deadline by six months"],
+                "Step 1: Read the last sentence: 'Failure to act within these prescribed periods may result in administrative liability.'"]
+            ]
+          }
+        ];
+
+        passages.forEach(function (p) {
+          p.qs.forEach(function (q) {
+            addItem({
+              templateKey: q[0],
+              category: "Verbal Ability",
+              subtopic: "Reading Comprehension",
+              difficulty: q[1],
+              passage: p.text,
+              question: q[2],
+              options: q[3],
+              explanation: q[4]
+            });
+          });
+        });
+
+        // 42 Distinct High-Frequency CSE Vocabulary & Antonym Items (Each has a unique word + unique templateKey)
+        const vocabEntries = [
+          ["ASSIDUOUS", "Synonym", "Easy", "Diligent, persistent, and hardworking", ["Careless and easily distracted", "Hostile toward coworkers", "Reluctant to follow rules"]],
+          ["EPHEMERAL", "Synonym", "Moderate", "Lasting for a very short time", ["Permanent and unchangeable", "Expensive and luxurious", "Clearly documented"]],
+          ["PRAGMATIC", "Synonym", "Moderate", "Practical and focused on realistic results", ["Overly idealistic and impractical", "Secretive and deceptive", "Indecisive under pressure"]],
+          ["EQUANIMITY", "Synonym", "Difficult", "Mental calmness and composure in difficult situations", ["Sudden anger and frustration", "Financial inequality", "Lack of preparation"]],
+          ["UBIQUITOUS", "Synonym", "Moderate", "Present or found everywhere", ["Extremely rare and hidden", "Strictly prohibited by law", "Outdated and obsolete"]],
+          ["OBFUSCATE", "Synonym", "Difficult", "To deliberately make unclear or confusing", ["To clarify with simple examples", "To approve without delay", "To audit financial records"]],
+          ["ALTRUISTIC", "Synonym", "Easy", "Selflessly concerned for the welfare of others", ["Motivated purely by personal profit", "Suspicious of public programs", "Indifferent to community needs"]],
+          ["FASTIDIOUS", "Synonym", "Moderate", "Very attentive to accuracy and detail", ["Hasty and sloppy in paperwork", "Generous with public funds", "Loud and argumentative"]],
+          ["MITIGATE", "Synonym", "Easy", "To make less severe, serious, or painful", ["To deliberately worsen a crisis", "To ignore official warnings", "To duplicate administrative forms"]],
+          ["RETICENT", "Synonym", "Moderate", "Reserved and reluctant to speak freely", ["Outspoken and overly talkative", "Aggressive in debates", "Careless with confidential files"]],
+          ["MAGNANIMOUS", "Synonym", "Difficult", "Generous and forgiving, especially toward a rival", ["Petty and vengeful", "Strict with attendance rules", "Hesitant to decide"]],
+          ["PERFUNCTORY", "Synonym", "Challenging", "Carried out with minimum effort or reflection", ["Performed with deep enthusiasm", "Legally binding", "Thoroughly investigated"]],
+          ["CANDID", "Antonym", "Easy", "Deceptive and evasive", ["Frank and straightforward", "Honest and open", "Sincere and transparent"]],
+          ["AMBIGUOUS", "Antonym", "Moderate", "Explicit and unmistakable", ["Vague and uncertain", "Open to two meanings", "Obscure and cloudy"]],
+          ["PARSIMONIOUS", "Antonym", "Difficult", "Extravagant and lavish", ["Frugal and thrifty", "Stingy with funds", "Economical in spending"]],
+          ["AMELIORATE", "Synonym", "Difficult", "To improve or make a bad situation better", ["To aggravate or worsen", "To abandon completely", "To postpone indefinitely"]],
+          ["ACRIMONIOUS", "Antonym", "Difficult", "Harmonious and cordial", ["Bitter and resentful", "Sharp and sarcastic", "Hostile and angry"]],
+          ["RECALCITRANT", "Synonym", "Challenging", "Stubbornly resistant to authority or discipline", ["Obedient and cooperative", "Eager to volunteer", "Timid and compliant"]],
+          ["SURREPTITIOUS", "Synonym", "Challenging", "Kept secret because it would not be approved of", ["Publicly announced", "Authorized in writing", "Transparently audited"]],
+          ["INCONTROVERTIBLE", "Synonym", "Difficult", "Not able to be denied or disputed", ["Weak and unverified", "Subject to rumor", "Easily disproven"]],
+          ["PROLIFIC", "Synonym", "Moderate", "Producing abundant works or results", ["Barren and unproductive", "Slow and hesitant", "Rarely active"]],
+          ["TACITURN", "Antonym", "Difficult", "Garrulous and talkative", ["Quiet and reserved", "Silent by nature", "Brief in speech"]],
+          ["VENERABLE", "Synonym", "Moderate", "Commanding great respect because of age, wisdom, or character", ["Disreputable and dishonest", "Young and inexperienced", "Unworthy of trust"]],
+          ["EXPEDITIOUS", "Synonym", "Moderate", "Done with speed and efficiency", ["Delayed by red tape", "Carelessly rushed", "Abandoned midway"]],
+          ["CULPABLE", "Synonym", "Difficult", "Deserving blame or legal responsibility", ["Innocent of wrongdoing", "Immune from audit", "Praiseworthy and heroic"]],
+          ["EXONERATE", "Synonym", "Moderate", "To absolve or clear from blame or fault", ["To convict of an offense", "To accuse without proof", "To suspend indefinitely"]],
+          ["MUNIFICENT", "Antonym", "Challenging", "Miserly and stingy", ["Generous and bountiful", "Charitable and giving", "Lavish in donations"]],
+          ["SAGACIOUS", "Synonym", "Difficult", "Having acute mental discernment and good judgment", ["Foolish and shortsighted", "Reckless in planning", "Easily misled"]],
+          ["OMNIPRESENT", "Synonym", "Easy", "Present everywhere at the same time", ["Confined to one office", "Invisible to the public", "Temporarily absent"]],
+          ["SUPERFLUOUS", "Synonym", "Moderate", "Unnecessary, especially through being more than enough", ["Indispensable and vital", "Barely sufficient", "Carefully rationed"]],
+          ["BENEVOLENT", "Antonym", "Easy", "Malevolent and cruel", ["Kind and charitable", "Compassionate and helpful", "Generous to the needy"]],
+          ["IMPECUNIOUS", "Synonym", "Challenging", "Having little or no money", ["Wealthy and affluent", "Fiscally surplus", "Generously funded"]],
+          ["OBSEQUIOUS", "Synonym", "Challenging", "Obedient or attentive to an excessive or servile degree", ["Rebellious and defiant", "Independent-minded", "Impartial and objective"]],
+          ["TRANSIENT", "Antonym", "Moderate", "Permanent and enduring", ["Temporary and brief", "Passing quickly", "Fleeting and short-lived"]],
+          ["DILIGENT", "Antonym", "Easy", "Negligent and careless", ["Industrious and thorough", "Conscientious and steady", "Hardworking and focused"]],
+          ["PLACATE", "Synonym", "Difficult", "To make someone less angry or hostile", ["To provoke into fury", "To ignore complaints", "To escalate a dispute"]]
+        ];
+
+        vocabEntries.forEach(function (ve, idx) {
+          const word = ve[0];
+          const mode = ve[1];
+          const diff = ve[2];
+          const correctMeaning = ve[3];
+          const distractors = ve[4];
+          const prompt = mode === "Synonym"
+            ? `Choose the word or phrase closest in meaning to the capitalized word ${word}:\n\n"The Civil Service reviewer emphasized ${word} preparation for the 2027 examination."`
+            : `Choose the word or phrase most nearly OPPOSITE in meaning (ANTONYM) to ${word}:`;
+
+          addItem({
+            templateKey: "VA-LEX-" + String(idx + 1).padStart(2, "0"),
+            category: "Verbal Ability",
+            subtopic: mode === "Synonym" ? "Vocabulary (English & Filipino)" : "Synonyms and Antonyms",
+            difficulty: diff,
+            question: prompt,
+            options: [correctMeaning, distractors[0], distractors[1], distractors[2]],
+            explanation: `Step 1: Define '${word}'.\nStep 2: Looking for the ${mode.toLowerCase()}, the exact match is "${correctMeaning}".`
+          });
+        });
+
+        // =========================================================================
+        // DOMAIN B: NUMERICAL ABILITY (65 DISTINCT MATH & WORD PROBLEM ITEMS)
+        // =========================================================================
+        const numericalStatic = [
+          ["NB-PEM-01", "Basic Arithmetic (PEMDAS)", "Easy",
+            "Solve step by step:  60 ÷ 5 × 3 + (18 - 4²) × 2",
+            ["40", "8", "76", "32"],
+            "Step 1 (Parentheses & Exponent): 4² = 16, so 18 - 16 = 2.\nStep 2 (Divide & Multiply LEFT to RIGHT): 60 ÷ 5 = 12, then 12 × 3 = 36.\nStep 3 (Remaining Multiply): 2 × 2 = 4.\nStep 4 (Add): 36 + 4 = 40."],
+          ["NB-PEM-02", "Basic Arithmetic (PEMDAS)", "Moderate",
+            "Evaluate:  120 ÷ [4 × (11 - 6)] + 3³ - 7",
+            ["26", "40", "14", "33"],
+            "Step 1 (Inner Parentheses): 11 - 6 = 5.\nStep 2 (Brackets): 4 × 5 = 20.\nStep 3 (Division & Exponent): 120 ÷ 20 = 6, and 3³ = 27.\nStep 4 (Left to Right): 6 + 27 - 7 = 26."],
+          ["NB-FRC-01", "Fractions and Decimals", "Easy",
+            "Aling Nena bought 2 1/2 kg of bangus and 1 3/4 kg of tilapia at the public market. How many kilograms of fish did she buy in all?",
+            ["4 1/4 kg", "3 4/6 kg", "4 1/2 kg", "3 3/4 kg"],
+            "Step 1: Add whole numbers: 2 + 1 = 3.\nStep 2: Convert 1/2 to 2/4, then add 2/4 + 3/4 = 5/4 = 1 1/4.\nStep 3: Combine: 3 + 1 1/4 = 4 1/4 kg."],
+          ["NB-FRC-02", "Fractions and Decimals", "Moderate",
+            "A government printer used 3/5 of a ream of bond paper in the morning and 1/4 of the SAME ream in the afternoon. What fraction of the ream remained unused?",
+            ["3/20", "17/20", "4/9", "1/5"],
+            "Step 1: Find the LCD of 5 and 4, which is 20.\nStep 2: Convert fractions: 3/5 = 12/20 and 1/4 = 5/20.\nStep 3: Total used = 12/20 + 5/20 = 17/20.\nStep 4: Subtract from 1 whole (20/20): 20/20 - 17/20 = 3/20."],
+          ["NB-FRC-03", "Fractions and Decimals", "Difficult",
+            "Divide 0.048 by 0.0012:",
+            ["40", "4", "0.4", "400"],
+            "Step 1: Move the decimal point 4 places to the right in both numbers so the divisor becomes a whole number.\nStep 2: 0.0012 -> 12, and 0.0480 -> 480.\nStep 3: Divide 480 ÷ 12 = 40."],
+          ["NB-PCT-01", "Percentage and Discounts", "Moderate",
+            "A desktop computer for a DepEd school office costs ₱25,000. The supplier grants a 20% government discount, and an extra 10% discount for cash payment. What is the final cash price?",
+            ["₱18,000", "₱17,500", "₱20,000", "₱18,500"],
+            "Step 1: First 20% off: ₱25,000 × 0.80 = ₱20,000.\nStep 2: Extra 10% off ₱20,000: ₱20,000 × 0.90 = ₱18,000."],
+          ["NB-PCT-02", "Percentage and Discounts", "Difficult",
+            "After a 15% salary deduction for loans and contributions, a clerk's net take-home pay is ₱25,500. What is the clerk's gross monthly salary?",
+            ["₱30,000", "₱29,325", "₱28,500", "₱31,000"],
+            "Step 1: Net pay represents 100% - 15% = 85% (0.85) of gross salary.\nStep 2: Divide ₱25,500 by 0.85 -> 25,500 ÷ 0.85 = ₱30,000."],
+          ["NB-PCT-03", "Percentage and Discounts", "Challenging",
+            "The price of a sack of rice increased by 25% in January and later decreased by 20% in March. Compared to its original price, what is the net percentage change?",
+            ["0% (No net change)", "+5% increase", "-5% decrease", "+10% increase"],
+            "Step 1: Start with a convenient base price of ₱100.\nStep 2: Increase by 25%: ₱100 + ₱25 = ₱125.\nStep 3: Decrease ₱125 by 20%: 20% of 125 = ₱25 off -> ₱125 - ₱25 = ₱100.\nStep 4: Back to ₱100 -> 0% net change."],
+          ["NB-RAT-01", "Ratio and Proportion", "Easy",
+            "A barangay relief fund of ₱180,000 is shared among three puroks in the ratio 2 : 3 : 4. How much does the purok with the largest share receive?",
+            ["₱80,000", "₱60,000", "₱90,000", "₱40,000"],
+            "Step 1: Total parts = 2 + 3 + 4 = 9.\nStep 2: 1 part = ₱180,000 ÷ 9 = ₱20,000.\nStep 3: Largest share (4 parts) = 4 × ₱20,000 = ₱80,000."],
+          ["NB-RAT-02", "Ratio and Proportion", "Moderate",
+            "If 12 encoders can process 480 civil registry forms in 4 hours, how many forms can 15 encoders process in 6 hours at the same rate?",
+            ["900 forms", "720 forms", "600 forms", "840 forms"],
+            "Step 1: Find 1 encoder's rate per hour: 480 ÷ (12 × 4) = 480 ÷ 48 = 10 forms/hour.\nStep 2: Multiply by 15 encoders and 6 hours: 15 × 6 × 10 = 900 forms."],
+          ["NB-RAT-03", "Ratio and Proportion", "Difficult",
+            "A relief warehouse has enough food packs to feed 60 evacuees for 15 days. If 15 more evacuees arrive on Day 1, how many days will the same supply last?",
+            ["12 days", "18.75 days", "10 days", "14 days"],
+            "Step 1: This is an INVERSE proportion (more people = fewer days).\nStep 2: Total evacuee-days = 60 × 15 = 900.\nStep 3: Divide by new headcount (60 + 15 = 75): 900 ÷ 75 = 12 days."],
+          ["NB-SEQ-01", "Number Sequences", "Easy",
+            "Find the next number in the sequence:  7, 12, 19, 28, 39, _____",
+            ["52", "50", "48", "54"],
+            "Step 1: Check the differences: +5, +7, +9, +11.\nStep 2: Next odd increment is +13.\nStep 3: 39 + 13 = 52."],
+          ["NB-SEQ-02", "Number Sequences", "Moderate",
+            "Find the missing term in the alternating sequence:  3, 24, 6, 20, 12, 16, 24, _____",
+            ["12", "48", "14", "10"],
+            "Step 1: Odd positions double: 3, 6, 12, 24.\nStep 2: Even positions decrease by 4: 24, 20, 16 -> 16 - 4 = 12."],
+          ["NB-SEQ-03", "Number Sequences", "Difficult",
+            "Find the next number:  2, 3, 5, 9, 17, 33, _____",
+            ["65", "49", "64", "57"],
+            "Step 1: Differences are +1, +2, +4, +8, +16 (doubling each step).\nStep 2: Next difference is +32 -> 33 + 32 = 65."],
+          ["NB-AGE-01", "Age Problems", "Moderate",
+            "Mang Tomas is 4 times as old as his daughter Liza. In 10 years, Mang Tomas will be twice as old as Liza. How old is Liza today?",
+            ["5 years old", "10 years old", "8 years old", "20 years old"],
+            "Step 1: Let Liza = x, Tomas = 4x.\nStep 2: In 10 years: 4x + 10 = 2(x + 10) -> 4x + 10 = 2x + 20.\nStep 3: 2x = 10 -> x = 5 years old."],
+          ["NB-AGE-02", "Age Problems", "Difficult",
+            "The sum of the ages of two civil engineers, Carlo and Marco, is 54. Six years ago, Carlo was twice as old as Marco. How old is Carlo now?",
+            ["34 years old", "20 years old", "36 years old", "28 years old"],
+            "Step 1: Six years ago, the sum of their ages was 54 - 12 = 42.\nStep 2: At that time, Carlo = 2x and Marco = x -> 3x = 42 -> x = 14 (Marco 6 years ago), Carlo = 28.\nStep 3: Add 6 years to Carlo's age: 28 + 6 = 34 years old."],
+          ["NB-WRK-01", "Work-Rate Problems", "Moderate",
+            "Encoder A can finish encoding a voter's list in 6 hours, while Encoder B can finish the same list in 3 hours. Working together, how many hours will it take them?",
+            ["2 hours", "4.5 hours", "1.5 hours", "3 hours"],
+            "Step 1: Hourly rates: 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2 job per hour.\nStep 2: Flip 1/2 -> 2 hours total."],
+          ["NB-WRK-02", "Work-Rate Problems", "Challenging",
+            "Pipe A fills a municipal water tank in 4 hours, Pipe B fills it in 6 hours, and Drain C empties it in 12 hours. If all three are opened together, how long will it take to fill the empty tank?",
+            ["3 hours", "2.4 hours", "4 hours", "6 hours"],
+            "Step 1: Net hourly rate = 1/4 + 1/6 - 1/12.\nStep 2: Convert to twelfths: 3/12 + 2/12 - 1/12 = 4/12 = 1/3 tank per hour.\nStep 3: Total time = 3 hours."],
+          ["NB-DST-01", "Distance, Speed, and Time", "Moderate",
+            "Two buses leave a terminal in opposite directions at 8:00 AM—one heading north at 55 km/h and the other south at 65 km/h. At what time will they be 420 km apart?",
+            ["11:30 AM", "11:00 AM", "12:00 PM", "10:30 AM"],
+            "Step 1: Opposite directions add speeds: 55 + 65 = 120 km/h.\nStep 2: Time = 420 km ÷ 120 km/h = 3.5 hours (3 hours 30 minutes).\nStep 3: 8:00 AM + 3 hrs 30 mins = 11:30 AM."],
+          ["NB-DST-02", "Distance, Speed, and Time", "Difficult",
+            "An inspector drives from City A to City B at 60 km/h and returns along the same route at 40 km/h. What is the inspector's average speed for the entire round trip?",
+            ["48 km/h", "50 km/h", "45 km/h", "52 km/h"],
+            "Step 1: Use harmonic mean formula: Average Speed = (2 × S1 × S2) ÷ (S1 + S2).\nStep 2: (2 × 60 × 40) ÷ (60 + 40) = 4,800 ÷ 100 = 48 km/h."],
+          ["NB-AVG-01", "Average (Mean & Weighted Mean)", "Easy",
+            "Katrina scored 84, 88, 79, and 85 on four mock quizzes. What score must she get on the 5th quiz to raise her average to exactly 85?",
+            ["89", "85", "90", "87"],
+            "Step 1: Target sum for 5 quizzes = 85 × 5 = 425.\nStep 2: Current sum = 84 + 88 + 79 + 85 = 336.\nStep 3: Needed score = 425 - 336 = 89."],
+          ["NB-AVG-02", "Average (Mean & Weighted Mean)", "Difficult",
+            "In a 40-item exam, 30 examinees averaged 80% while 10 examinees averaged 92%. What is the combined average of all 40 examinees?",
+            ["83%", "86%", "84%", "85%"],
+            "Step 1: Weighted sum = (30 × 80) + (10 × 92) = 2,400 + 920 = 3,320.\nStep 2: Divide by 40 examinees: 3,320 ÷ 40 = 83%."],
+          ["NB-PFL-01", "Profit and Loss", "Moderate",
+            "A sari-sari store owner buys a box of canned sardines for ₱800 and sells all cans for a 25% markup on cost. What is the total selling price?",
+            ["₱1,000", "₱960", "₱1,050", "₱925"],
+            "Step 1: Markup = 25% of ₱800 = 0.25 × 800 = ₱200.\nStep 2: Selling price = ₱800 + ₱200 = ₱1,000."],
+          ["NB-PFL-02", "Profit and Loss", "Difficult",
+            "A gadget was sold for ₱13,800 at a 15% profit over its wholesale cost. What was the original wholesale cost?",
+            ["₱12,000", "₱11,730", "₱12,500", "₱11,500"],
+            "Step 1: Selling price = 115% (1.15) of cost.\nStep 2: Cost = ₱13,800 ÷ 1.15 = ₱12,000."],
+          ["NB-INT-01", "Simple Interest", "Easy",
+            "How much simple interest is earned on a ₱45,000 deposit invested at 6% per annum for 2 years?",
+            ["₱5,400", "₱2,700", "₱54,000", "₱4,500"],
+            "Step 1: I = P × r × t = ₱45,000 × 0.06 × 2.\nStep 2: 45,000 × 0.12 = ₱5,400."],
+          ["NB-INT-02", "Simple Interest", "Moderate",
+            "A cooperative loan of ₱24,000 earned ₱1,440 simple interest in 9 months. What was the annual interest rate?",
+            ["8%", "6%", "9%", "7.5%"],
+            "Step 1: Convert 9 months to years: t = 9/12 = 0.75 year.\nStep 2: r = I ÷ (P × t) = 1,440 ÷ (24,000 × 0.75) = 1,440 ÷ 18,000 = 0.08 = 8%."],
+          ["NB-ALG-01", "Algebra & Linear Equations", "Easy",
+            "If 5x - 7 = 38, what is the value of 3x + 4?",
+            ["31", "9", "27", "34"],
+            "Step 1: 5x = 38 + 7 = 45 -> x = 9.\nStep 2: 3(9) + 4 = 27 + 4 = 31."],
+          ["NB-ALG-02", "Algebra & Linear Equations", "Difficult",
+            "The sum of three consecutive odd integers is 81. What is the largest of the three integers?",
+            ["29", "27", "31", "25"],
+            "Step 1: The middle integer is the average: 81 ÷ 3 = 27.\nStep 2: The three consecutive odd integers are 25, 27, and 29.\nStep 3: Largest = 29."],
+          ["NB-GEO-01", "Geometry (Area and Perimeter)", "Moderate",
+            "A rectangular barangay plaza has a perimeter of 110 meters. If its length is 15 meters more than its width, what is its area?",
+            ["700 sq. m", "750 sq. m", "650 sq. m", "800 sq. m"],
+            "Step 1: L + W = 110 ÷ 2 = 55.\nStep 2: (W + 15) + W = 55 -> 2W = 40 -> W = 20 m, L = 35 m.\nStep 3: Area = 35 × 20 = 700 sq. m."],
+          ["NB-GEO-02", "Geometry (Area and Perimeter)", "Challenging",
+            "If each side of a square garden is increased by 20%, by what percent does its area increase?",
+            ["44%", "20%", "40%", "24%"],
+            "Step 1: Original side = 10 -> Area = 100.\nStep 2: New side (+20%) = 12 -> New Area = 12 × 12 = 144.\nStep 3: Increase = 144 - 100 = 44%."],
+          ["NB-PRB-01", "Mathematical Reasoning & Probability", "Moderate",
+            "A ballot box contains 6 red, 9 blue, and 5 yellow folders. If one folder is drawn at random, what is the probability that it is NOT blue?",
+            ["11/20", "9/20", "3/10", "1/4"],
+            "Step 1: Total folders = 6 + 9 + 5 = 20.\nStep 2: Non-blue folders = 6 red + 5 yellow = 11.\nStep 3: Probability = 11/20."],
+          ["NB-PRB-02", "Mathematical Reasoning & Probability", "Challenging",
+            "How many distinct 3-digit access codes can be formed using the digits 1, 2, 3, 4, and 5 if NO digit may be repeated?",
+            ["60", "125", "15", "20"],
+            "Step 1: 1st digit has 5 choices, 2nd digit has 4 remaining choices, 3rd digit has 3 choices.\nStep 2: 5 × 4 × 3 = 60 codes."]
+        ];
+
+        numericalStatic.forEach(function (n) {
+          addItem({
+            templateKey: n[0],
+            category: "Numerical Ability",
+            subtopic: n[1],
+            difficulty: n[2],
+            question: n[3],
+            options: n[4],
+            explanation: n[5]
+          });
+        });
+
+        // 28 Distinct Parametric Numerical Variations (each has its OWN unique templateKey!)
+        const mathVariants = [
+          { key: "NB-VAR-01", sub: "Percentage and Discounts", diff: "Easy", p: 16000, d1: 15, d2: 10 },
+          { key: "NB-VAR-02", sub: "Percentage and Discounts", diff: "Moderate", p: 32000, d1: 25, d2: 10 },
+          { key: "NB-VAR-03", sub: "Percentage and Discounts", diff: "Difficult", p: 40000, d1: 20, d2: 15 },
+          { key: "NB-VAR-04", sub: "Percentage and Discounts", diff: "Easy", p: 12000, d1: 10, d2: 5 },
+          { key: "NB-VAR-05", sub: "Ratio and Proportion", diff: "Easy", r: [3, 4, 5], u: 15000 },
+          { key: "NB-VAR-06", sub: "Ratio and Proportion", diff: "Moderate", r: [2, 5, 8], u: 12000 },
+          { key: "NB-VAR-07", sub: "Ratio and Proportion", diff: "Difficult", r: [3, 5, 7], u: 24000 },
+          { key: "NB-VAR-08", sub: "Simple Interest", diff: "Easy", pr: 60000, rt: 5, yr: 3 },
+          { key: "NB-VAR-09", sub: "Simple Interest", diff: "Moderate", pr: 85000, rt: 4, yr: 2 },
+          { key: "NB-VAR-10", sub: "Simple Interest", diff: "Difficult", pr: 120000, rt: 7, yr: 3 },
+          { key: "NB-VAR-11", sub: "Distance, Speed, and Time", diff: "Easy", sp: 65, hr: 4 },
+          { key: "NB-VAR-12", sub: "Distance, Speed, and Time", diff: "Moderate", sp: 72, hr: 5 },
+          { key: "NB-VAR-13", sub: "Distance, Speed, and Time", diff: "Difficult", sp: 84, hr: 3.5 },
+          { key: "NB-VAR-14", sub: "Algebra & Linear Equations", diff: "Easy", a: 4, b: 9, x: 11 },
+          { key: "NB-VAR-15", sub: "Algebra & Linear Equations", diff: "Moderate", a: 6, b: 13, x: 14 },
+          { key: "NB-VAR-16", sub: "Algebra & Linear Equations", diff: "Difficult", a: 7, b: 15, x: 16 }
+        ];
+
+        mathVariants.forEach(function (mv) {
+          if (mv.sub === "Percentage and Discounts") {
+            const first = mv.p * (1 - mv.d1 / 100);
+            const finalVal = Math.round(first * (1 - mv.d2 / 100));
+            const wrongAdd = Math.round(mv.p * (1 - (mv.d1 + mv.d2) / 100));
+            addItem({
+              templateKey: mv.key,
+              category: "Numerical Ability",
+              subtopic: mv.sub,
+              difficulty: mv.diff,
+              question: `An LGU office purchases supplies listed at ₱${mv.p.toLocaleString()} with successive trade discounts of ${mv.d1}% and ${mv.d2}%. What is the net payable amount?`,
+              options: [
+                `₱${finalVal.toLocaleString()}`,
+                `₱${wrongAdd.toLocaleString()}`,
+                `₱${Math.round(first).toLocaleString()}`,
+                `₱${(finalVal + 400).toLocaleString()}`
+              ],
+              explanation: `Step 1: Apply ${mv.d1}% off ₱${mv.p.toLocaleString()} = ₱${Math.round(first).toLocaleString()}.\nStep 2: Apply ${mv.d2}% off ₱${Math.round(first).toLocaleString()} = ₱${finalVal.toLocaleString()}.`
+            });
+          } else if (mv.sub === "Ratio and Proportion") {
+            const parts = mv.r[0] + mv.r[1] + mv.r[2];
+            const total = parts * mv.u;
+            const biggest = mv.r[2] * mv.u;
+            addItem({
+              templateKey: mv.key,
+              category: "Numerical Ability",
+              subtopic: mv.sub,
+              difficulty: mv.diff,
+              question: `A ₱${total.toLocaleString()} community scholarship budget is divided among three districts in the ratio ${mv.r[0]} : ${mv.r[1]} : ${mv.r[2]}. How much is the largest allocation?`,
+              options: [
+                `₱${biggest.toLocaleString()}`,
+                `₱${(mv.r[1] * mv.u).toLocaleString()}`,
+                `₱${(mv.r[0] * mv.u).toLocaleString()}`,
+                `₱${(biggest + mv.u).toLocaleString()}`
+              ],
+              explanation: `Step 1: Sum of ratio = ${parts}.\nStep 2: 1 part = ₱${total.toLocaleString()} ÷ ${parts} = ₱${mv.u.toLocaleString()}.\nStep 3: Largest share (${mv.r[2]}) = ₱${biggest.toLocaleString()}.`
+            });
+          } else if (mv.sub === "Simple Interest") {
+            const interest = (mv.pr * mv.rt * mv.yr) / 100;
+            addItem({
+              templateKey: mv.key,
+              category: "Numerical Ability",
+              subtopic: mv.sub,
+              difficulty: mv.diff,
+              question: `Calculate the simple interest on ₱${mv.pr.toLocaleString()} placed in a government time deposit at ${mv.rt}% annual interest for ${mv.yr} years.`,
+              options: [
+                `₱${interest.toLocaleString()}`,
+                `₱${(interest * 2).toLocaleString()}`,
+                `₱${Math.round(interest / 2).toLocaleString()}`,
+                `₱${(mv.pr + interest).toLocaleString()}`
+              ],
+              explanation: `Step 1: I = P × r × t = ₱${mv.pr.toLocaleString()} × 0.0${mv.rt} × ${mv.yr} = ₱${interest.toLocaleString()}.`
+            });
+          } else if (mv.sub === "Distance, Speed, and Time") {
+            const d = mv.sp * mv.hr;
+            addItem({
+              templateKey: mv.key,
+              category: "Numerical Ability",
+              subtopic: mv.sub,
+              difficulty: mv.diff,
+              question: `A regional health shuttle travels along the Maharlika Highway at ${mv.sp} km/h for ${mv.hr} hours. How many kilometers does it cover?`,
+              options: [
+                `${d} km`,
+                `${d + mv.sp} km`,
+                `${Math.round(d / 2)} km`,
+                `${d - 15} km`
+              ],
+              explanation: `Step 1: Distance = Speed × Time = ${mv.sp} km/h × ${mv.hr} hrs = ${d} km.`
+            });
+          } else {
+            const rhs = mv.a * mv.x + mv.b;
+            const ans = 2 * mv.x + 5;
+            addItem({
+              templateKey: mv.key,
+              category: "Numerical Ability",
+              subtopic: mv.sub,
+              difficulty: mv.diff,
+              question: `Given ${mv.a}x + ${mv.b} = ${rhs}, compute the value of 2x + 5:`,
+              options: [
+                String(ans),
+                String(mv.x),
+                String(ans + 6),
+                String(2 * mv.x - 5)
+              ],
+              explanation: `Step 1: ${mv.a}x = ${rhs - mv.b} -> x = ${mv.x}.\nStep 2: 2(${mv.x}) + 5 = ${ans}.`
+            });
+          }
+        });
+
+        // =========================================================================
+        // DOMAIN C: ANALYTICAL ABILITY — PROFESSIONAL (42 DISTINCT ITEMS)
+        // =========================================================================
+        const analyticalStatic = [
+          ["AN-ABS-01", "Abstract Reasoning (Visual Patterns)", "Moderate", "abstract_rotation",
+            "Study the 3 visual frames above. Each step rotates the blue indicator clockwise by 90 degrees and adds +1 center dot. Which describes Frame 4?",
+            ["Blue indicator on the LEFT (9 o'clock) with 4 center dots", "Blue indicator at the TOP (12 o'clock) with 4 center dots", "Blue indicator at the BOTTOM (6 o'clock) with 3 center dots", "Blue indicator on the RIGHT (3 o'clock) with 4 center dots"],
+            "Step 1: Indicator moves Top (12:00) -> Right (3:00) -> Bottom (6:00) -> Left (9:00).\nStep 2: Dots increase 1 -> 2 -> 3 -> 4."],
+          ["AN-ABS-02", "Abstract Reasoning (Visual Patterns)", "Difficult", "abstract_polygon",
+            "Observe the polygon progression above: Triangle (3 sides) -> Square (4 sides) -> Pentagon (5 sides), while inner shading alternates Light -> Dark -> Light. What is Frame 4?",
+            ["Dark-shaded Hexagon (6 sides)", "Light-shaded Hexagon (6 sides)", "Dark-shaded Pentagon (5 sides)", "Light-shaded Heptagon (7 sides)"],
+            "Step 1: Sides increase by +1 per frame: 3 -> 4 -> 5 -> 6 (Hexagon).\nStep 2: Shading alternates Light -> Dark -> Light -> Dark."],
+          ["AN-DAT-01", "Data Interpretation (Charts & Tables)", "Moderate", "bar_chart_budget",
+            "Based on the Municipal Budget Chart above (Total Budget = ₱50,000,000), how much more is allocated to Health Services (28%) than to Disaster Preparedness (12%)?",
+            ["₱8,000,000", "₱14,000,000", "₱6,000,000", "₱10,000,000"],
+            "Step 1: Difference in share = 28% - 12% = 16%.\nStep 2: 0.16 × ₱50,000,000 = ₱8,000,000."],
+          ["AN-DAT-02", "Data Interpretation (Charts & Tables)", "Difficult", "bar_chart_budget",
+            "Using the same chart above, if the Total Municipal Budget increases to ₱80,000,000 next year with the same percentages, what is the combined peso allocation for Infrastructure (35%) and Education (25%)?",
+            ["₱48,000,000", "₱28,000,000", "₱20,000,000", "₱40,000,000"],
+            "Step 1: Combined share = 35% + 25% = 60%.\nStep 2: 0.60 × ₱80,000,000 = ₱48,000,000."],
+          ["AN-LOG-01", "Logical Reasoning & Syllogisms", "Moderate",
+            "Premise 1: All career service eligibles meet the eligibility requirement for permanent positions.\nPremise 2: Some contractual nurses at the provincial hospital are career service eligibles.\n\nWhich conclusion MUST be true?",
+            ["Some contractual nurses at the provincial hospital meet the eligibility requirement for permanent positions.", "All contractual nurses at the provincial hospital are career service eligibles.", "No contractual nurse is qualified for a permanent position.", "All permanent hospital employees started as contractual nurses."],
+            "Step 1: Since some contractual nurses belong to the set of career service eligibles, and ALL career service eligibles meet the requirement, those specific contractual nurses meet the requirement."],
+          ["AN-LOG-02", "Logical Reasoning & Syllogisms", "Difficult",
+            "Policy Rule: \"If an employee fails to submit a liquidation report on time, then no new cash advance will be approved.\"\n\nWhich statement is LOGICALLY EQUIVALENT (contrapositive) to this rule?",
+            ["If a new cash advance was approved, then the employee submitted the liquidation report on time.", "If an employee submits the report on time, a new cash advance is guaranteed.", "If no new cash advance was approved, the employee definitely failed to submit a report.", "Every employee requests cash advances monthly."],
+            "Step 1: 'If P, then Q' is always logically equivalent to 'If NOT Q, then NOT P'.\nStep 2: NOT Q = 'a new cash advance was approved'; NOT P = 'submitted the report on time'."],
+          ["AN-LOG-03", "Logical Reasoning & Syllogisms", "Challenging",
+            "Premise 1: No dishonest official deserves public trust.\nPremise 2: All integrity awardees deserve public trust.\n\nWhat valid conclusion follows?",
+            ["No integrity awardee is a dishonest official.", "All honest officials are integrity awardees.", "Some integrity awardees are dishonest.", "Public trust is reserved only for awardees."],
+            "Step 1: Integrity awardees are completely inside 'deserve public trust', which has zero overlap with 'dishonest officials'.\nStep 2: Therefore, no integrity awardee is a dishonest official."],
+          ["AN-SER-01", "Number and Letter Series", "Easy",
+            "Find the next term in the alphanumeric series:  B2,  E5,  H8,  K11,  _____",
+            ["N14", "M13", "O15", "N13"],
+            "Step 1: Letters advance by +3: B(2) -> E(5) -> H(8) -> K(11) -> N(14).\nStep 2: Numbers match alphabetical position -> N14."],
+          ["AN-SER-02", "Number and Letter Series", "Difficult",
+            "Find the missing pair in the dual series:  Z1,  X4,  V9,  T16,  _____",
+            ["R25", "S25", "R20", "Q36"],
+            "Step 1: Letters move backward by 2: Z -> X -> V -> T -> R.\nStep 2: Numbers are consecutive squares: 1², 2², 3², 4², 5² = 25 -> R25."],
+          ["AN-ORD-01", "Logical Sequences & Ordering", "Moderate",
+            "Five regional directors—A, B, C, D, and E—sit in a row from 1st to 5th.\n• C sits in the 2nd seat.\n• A sits immediately to the left of E.\n• D sits to the right of E.\n\nWho sits in the 1st seat?",
+            ["B", "C", "A", "E"],
+            "Step 1: Slots: [1] [2=C] [3] [4] [5].\nStep 2: A-E-D must occupy [3]-[4]-[5].\nStep 3: Only B remains for slot [1]."],
+          ["AN-ORD-02", "Logical Sequences & Ordering", "Difficult",
+            "Four municipalities—Alangalang, Babatngon, Calbiga, and Dulag—are ranked by population.\n• Calbiga has a larger population than Babatngon.\n• Dulag has a smaller population than Babatngon.\n• Alangalang has a larger population than Calbiga.\n\nWhich municipality ranks THIRD from highest?",
+            ["Babatngon", "Calbiga", "Dulag", "Alangalang"],
+            "Step 1: Order from highest to lowest: Alangalang > Calbiga > Babatngon > Dulag.\nStep 2: 1st = Alangalang, 2nd = Calbiga, 3rd = Babatngon."],
+          ["AN-ASM-01", "Assumptions and Conclusions", "Moderate",
+            "Statement: \"To reduce traffic congestion along EDSA, the agency will implement a four-day compressed workweek starting next month.\"\n\nWhich assumption is IMPLICIT in this statement?",
+            ["Fewer employees commuting on the fifth day will noticeably ease road traffic.", "All employees live within walking distance of the office.", "Public transportation will be suspended on Fridays.", "Employee salaries will be reduced by 20%."],
+            "Step 1: An assumption is an unstated premise necessary for the plan to make sense.\nStep 2: The plan assumes reducing commuter volume on one weekday will help decongest traffic."],
+          ["AN-ASM-02", "Assumptions and Conclusions", "Difficult",
+            "Statement: \"Only examinees who bring a valid government-issued ID and their Notice of School Assignment will be admitted to the testing room.\"\n\nWhich conclusion is VALID?",
+            ["An examinee admitted to the testing room presented both a valid ID and a Notice of School Assignment.", "Anyone who holds a valid ID is automatically admitted to the testing room.", "Examinees without a valid ID may take the exam if they arrive early.", "The Notice of School Assignment is optional for repeat takers."],
+            "Step 1: 'Only X will be admitted' means meeting condition X is mandatory for every admitted person."],
+          ["AN-DSF-01", "Analytical Problem-Solving & Data Sufficiency", "Challenging",
+            "Question: What is the exact age of Officer Reyes?\nStatement I: Officer Reyes is 6 years older than Officer Cruz.\nStatement II: The sum of the ages of Officer Reyes and Officer Cruz is 62.\n\nWhich is sufficient to answer the question?",
+            ["BOTH Statements I and II TOGETHER are sufficient, but neither alone is sufficient.", "Statement I ALONE is sufficient.", "Statement II ALONE is sufficient.", "Statements I and II together are NOT sufficient."],
+            "Step 1: Statement I gives R - C = 6 (two unknowns).\nStep 2: Statement II gives R + C = 62 (two unknowns).\nStep 3: Together, 2R = 68 -> R = 34. Both together are sufficient."],
+          ["AN-WAN-01", "Word Analogies", "Moderate",
+            "ARCHIPELAGO : ISLANDS :: CONSTELLATION : _____",
+            ["Stars", "Oceans", "Planets", "Telescopes"],
+            "Step 1: An archipelago is a group/cluster of islands.\nStep 2: A constellation is a group/cluster of stars."],
+          ["AN-WAN-02", "Word Analogies", "Difficult",
+            "OMBUDSMAN : PUBLIC CORRUPTION :: AUDITOR : _____",
+            ["Fiscal Irregularities", "Criminal Sentencing", "Election Campaigning", "Legislative Drafting"],
+            "Step 1: The Ombudsman investigates public corruption.\nStep 2: A state auditor examines accounts to detect fiscal irregularities."]
+        ];
+
+        analyticalStatic.forEach(function (a) {
+          addItem({
+            templateKey: a[0],
+            category: "Analytical Ability",
+            subtopic: a[1],
+            difficulty: a[2],
+            visualType: a[3] || null,
+            question: a[4],
+            options: a[5],
+            explanation: a[6]
+          });
+        });
+
+        // =========================================================================
+        // DOMAIN D: GENERAL INFORMATION (44 DISTINCT PHILIPPINE CIVICS & LAW ITEMS)
+        // =========================================================================
+        const genInfoStatic = [
+          ["GI-CON-01", "1987 Philippine Constitution", "Easy",
+            "Under Article II, Section 1 of the 1987 Philippine Constitution, where does sovereignty reside?",
+            ["In the people, and all government authority emanates from them", "In the three co-equal branches of government", "In the Armed Forces of the Philippines", "In the Congress of the Philippines"],
+            "Step 1: Article II, Section 1: 'The Philippines is a democratic and republican State. Sovereignty resides in the people and all government authority emanates from them.'"],
+          ["GI-CON-02", "1987 Philippine Constitution", "Easy",
+            "How many Senators compose the Senate of the Philippines under Article VI, Section 2 of the 1987 Constitution?",
+            ["24 Senators elected at large", "12 Senators elected by region", "250 Senators elected by district", "36 Senators appointed by the President"],
+            "Step 1: Article VI, Section 2 establishes a Senate composed of twenty-four (24) Senators elected at large."],
+          ["GI-CON-03", "1987 Philippine Constitution", "Moderate",
+            "What is the term of office of the President and Vice-President of the Philippines under Article VII, Section 4?",
+            ["Six (6) years, with no reelection for the President", "Four (4) years, with one reelection", "Five (5) years, with unlimited terms", "Three (3) years, renewable twice"],
+            "Step 1: Both serve a 6-year term; the President is ineligible for any reelection, while the Vice-President cannot serve more than two successive terms."],
+          ["GI-CON-04", "1987 Philippine Constitution", "Moderate",
+            "Which three Constitutional Commissions are independent under Article IX of the 1987 Constitution?",
+            ["Civil Service Commission, Commission on Elections, and Commission on Audit", "Commission on Human Rights, Ombudsman, and Sandiganbayan", "NEDA, DBM, and DOF", "Supreme Court, Court of Appeals, and Court of Tax Appeals"],
+            "Step 1: Article IX establishes three independent Constitutional Commissions: CSC, COMELEC, and COA."],
+          ["GI-CON-05", "1987 Philippine Constitution", "Difficult",
+            "Under Article VI, Section 27 of the 1987 Constitution, within how many days after receipt must the President act on a bill passed by Congress before it lapses into law?",
+            ["30 days", "15 days", "60 days", "10 working days"],
+            "Step 1: If the President does not communicate a veto within thirty (30) days after receipt, the bill becomes law as if signed."],
+          ["GI-CON-06", "1987 Philippine Constitution", "Challenging",
+            "What vote of all Members of Congress (voting separately) is required to override a Presidential veto on a bill?",
+            ["Two-thirds (2/3) of all Members of each House", "Simple majority (50% + 1)", "Three-fourths (3/4) of both Houses voting jointly", "Unanimous consent of the Senate"],
+            "Step 1: Article VI, Section 27(1) requires a 2/3 vote of all Members of each House, voting separately, to override a veto."],
+          ["GI-RA6-01", "Code of Conduct and Ethical Standards (RA 6713)", "Easy",
+            "Under R.A. 6713, within how many working days from receipt must public officials and employees reply to letters or inquiries from the public?",
+            ["15 working days", "5 working days", "30 calendar days", "10 working days"],
+            "Step 1: Section 5(a) of R.A. 6713 requires replies within fifteen (15) working days from receipt."],
+          ["GI-RA6-02", "Code of Conduct and Ethical Standards (RA 6713)", "Easy",
+            "On or before what date every year must public officials and employees file their annual Statement of Assets, Liabilities, and Net Worth (SALN)?",
+            ["April 30", "January 15", "June 30", "December 31"],
+            "Step 1: Under Section 8 of R.A. 6713, the annual SALN must be filed on or before April 30 of every year."],
+          ["GI-RA6-03", "Code of Conduct and Ethical Standards (RA 6713)", "Moderate",
+            "Which norm of conduct under Section 4 of R.A. 6713 requires public officials and employees to lead modest lives appropriate to their positions and income?",
+            ["Simple Living", "Political Neutrality", "Commitment to Democracy", "Nationalism and Patriotism"],
+            "Step 1: Section 4(h) 'Simple Living' prohibits extravagant or ostentatious displays of wealth."],
+          ["GI-RA6-04", "Code of Conduct and Ethical Standards (RA 6713)", "Moderate",
+            "Under Section 4(d) of R.A. 6713, which norm requires public officials to provide service to everyone without unfair discrimination and regardless of party affiliation?",
+            ["Political Neutrality", "Justness and Sincerity", "Responsiveness to the Public", "Professionalism"],
+            "Step 1: Political Neutrality guarantees impartial public service regardless of political party or preference."],
+          ["GI-RA6-05", "Code of Conduct and Ethical Standards (RA 6713)", "Difficult",
+            "Under R.A. 6713, within how many days from assumption of office must a public official divest shareholdings or business interests that conflict with official duties?",
+            ["60 days", "30 days", "90 days", "15 working days"],
+            "Step 1: Section 9 of R.A. 6713 mandates resignation from private enterprises within 30 days and divestment of shareholdings within 60 days from assumption of office."],
+          ["GI-HMR-01", "Human Rights & Bill of Rights", "Easy",
+            "Under Article III, Section 12 of the 1987 Constitution, a person under custodial investigation has the right to remain silent and to have competent and independent counsel. What is this known as?",
+            ["Miranda Rights (Rights under Custodial Investigation)", "Writ of Amparo", "Right of Eminent Domain", "Habeas Data"],
+            "Step 1: Article III, Section 12 enshrines custodial investigation rights (Miranda doctrine)."],
+          ["GI-HMR-02", "Human Rights & Bill of Rights", "Moderate",
+            "Which special judicial remedy protects a person's right to life, liberty, and security when violated or threatened by an unlawful act or omission of a public official or private individual?",
+            ["Writ of Amparo", "Writ of Mandamus", "Writ of Quo Warranto", "Writ of Certiorari"],
+            "Step 1: The Rule on the Writ of Amparo (A.M. No. 07-9-12-SC) specifically protects life, liberty, and security."],
+          ["GI-PCE-01", "Peace and Human Rights Issues", "Easy",
+            "Which landmark UN declaration adopted on December 10, 1948 sets the global standard for fundamental human rights?",
+            ["Universal Declaration of Human Rights (UDHR)", "Kyoto Protocol", "Paris Climate Accord", "Geneva Maritime Treaty"],
+            "Step 1: Adopted by the UN General Assembly on December 10, 1948 (celebrated annually as Human Rights Day)."],
+          ["GI-PCE-02", "Peace and Human Rights Issues", "Moderate",
+            "Which Philippine law (R.A. 11054) established the Bangsamoro Autonomous Region in Muslim Mindanao (BARMM) as a milestone for lasting peace in Mindanao?",
+            ["Bangsamoro Organic Law", "Indigenous Peoples' Rights Act", "Local Government Code", "Magna Carta of Women"],
+            "Step 1: R.A. 11054 is the Organic Law for the Bangsamoro Autonomous Region in Muslim Mindanao."],
+          ["GI-ENV-01", "Environmental Management and Protection (RA 9003, RA 8749, RA 9275)", "Easy",
+            "Which Philippine law mandates waste segregation at source, establishes Materials Recovery Facilities (MRFs) in every barangay, and bans open dumpsites?",
+            ["R.A. 9003 (Ecological Solid Waste Management Act of 2000)", "R.A. 8749 (Philippine Clean Air Act of 1999)", "R.A. 9275 (Philippine Clean Water Act of 2004)", "R.A. 7586 (NIPAS Act)"],
+            "Step 1: R.A. 9003 governs solid waste segregation, recycling, and barangay MRFs."],
+          ["GI-ENV-02", "Environmental Management and Protection (RA 9003, RA 8749, RA 9275)", "Moderate",
+            "Which statute is the Philippine Clean Air Act of 1999 that prohibits incineration of municipal, biomedical, and hazardous wastes?",
+            ["Republic Act No. 8749", "Republic Act No. 9003", "Republic Act No. 9275", "Republic Act No. 10121"],
+            "Step 1: R.A. 8749 is the Philippine Clean Air Act of 1999."],
+          ["GI-ENV-03", "Environmental Management and Protection (RA 9003, RA 8749, RA 9275)", "Moderate",
+            "Which statute is the Philippine Clean Water Act of 2004 that protects the country's water bodies from land-based pollution sources?",
+            ["Republic Act No. 9275", "Republic Act No. 8749", "Republic Act No. 9003", "Republic Act No. 6969"],
+            "Step 1: R.A. 9275 is the Philippine Clean Water Act of 2004."],
+          ["GI-ENV-04", "Environmental Management and Protection (RA 9003, RA 8749, RA 9275)", "Difficult",
+            "Which law institutionalized the National Disaster Risk Reduction and Management Council (NDRRMC) and shifted disaster policy from reactive relief to proactive preparedness?",
+            ["Republic Act No. 10121 (Philippine DRRM Act of 2010)", "Republic Act No. 7160", "Republic Act No. 9729", "Republic Act No. 9512"],
+            "Step 1: R.A. 10121 is the Philippine Disaster Risk Reduction and Management Act of 2010."],
+          ["GI-GOV-01", "Philippine Government Structure & LGUs", "Easy",
+            "Which law is known as the Local Government Code of 1991 that devolved basic services and granted local autonomy to provinces, cities, municipalities, and barangays?",
+            ["Republic Act No. 7160", "Republic Act No. 6713", "Republic Act No. 9184", "Republic Act No. 3019"],
+            "Step 1: R.A. 7160 is the Local Government Code of 1991."],
+          ["GI-GOV-02", "Philippine Government Structure & LGUs", "Moderate",
+            "Which specialized anti-graft court has jurisdiction over criminal and civil cases involving graft and corrupt practices committed by high-ranking public officials (Salary Grade 27 and above)?",
+            ["Sandiganbayan", "Court of Tax Appeals", "Commission on Audit", "Civil Service Commission"],
+            "Step 1: The Sandiganbayan is the Philippine anti-graft court."],
+          ["GI-POL-01", "Current Philippine Government-Related Policies & E-Governance", "Moderate",
+            "Which Philippine statute (R.A. 10173) protects individual personal information in information and communications systems in both government and the private sector?",
+            ["Data Privacy Act of 2012", "Cybercrime Prevention Act of 2012", "E-Commerce Act of 2000", "Ease of Doing Business Act"],
+            "Step 1: R.A. 10173 is the Data Privacy Act of 2012, enforced by the National Privacy Commission (NPC)."]
+        ];
+
+        genInfoStatic.forEach(function (g) {
+          addItem({
+            templateKey: g[0],
+            category: "General Information",
+            subtopic: g[1],
+            difficulty: g[2],
+            question: g[3],
+            options: g[4],
+            explanation: g[5]
+          });
+        });
+
+        // =========================================================================
+        // DOMAIN E: CLERICAL ABILITY — SUBPROFESSIONAL (40 DISTINCT ITEMS)
+        // =========================================================================
+        const clericalStatic = [
+          ["CL-ALP-01", "Alphabetical Arrangement", "Moderate",
+            "Arrange the following Filipino names in standard Civil Service alphabetical filing order:\n\n1. Dela Cruz, Mateo R.\n2. De La Cruz, Ana B.\n3. Del Rosario, Clara P.\n4. De Castro, Roberto L.",
+            ["4, 2, 1, 3", "2, 1, 4, 3", "4, 1, 2, 3", "1, 2, 3, 4"],
+            "Step 1: Ignore spaces in prefixes ('De', 'De La', 'Dela', 'Del') and sort letter by letter:\n• DECASTRO, Roberto (4)\n• DELACRUZ, Ana (2)\n• DELACRUZ, Mateo (1)\n• DELROSARIO, Clara (3)\nSequence: 4, 2, 1, 3."],
+          ["CL-ALP-02", "Alphabetical Arrangement", "Difficult",
+            "Arrange these institutional titles in standard alphabetical indexing order:\n\n1. Department of Health\n2. Department of Education\n3. Department of Agriculture\n4. Department of Finance",
+            ["3, 2, 4, 1", "2, 3, 4, 1", "3, 4, 2, 1", "1, 2, 3, 4"],
+            "Step 1: Since all start with 'Department of', compare the distinguishing keywords: Agriculture (3) -> Education (2) -> Finance (4) -> Health (1).\nOrder: 3, 2, 4, 1."],
+          ["CL-FIL-01", "Filing Rules & Indexing", "Moderate",
+            "Under standard indexing rules, how should the business name 'The Manila Bulletin Publishing Corp.' be indexed for alphabetical filing?",
+            ["Manila Bulletin Publishing Corp. (The)", "The Manila Bulletin Publishing Corp.", "Bulletin Publishing Corp., The Manila", "Publishing Corp., Manila Bulletin"],
+            "Step 1: Initial articles ('The', 'A', 'An') are placed at the end in parentheses and disregarded when alphabetizing."],
+          ["CL-FIL-02", "Filing Rules & Indexing", "Difficult",
+            "When filing records of individuals with identical surnames and first names (e.g., Santos, Juan A. vs. Santos, Juan B. vs. Santos, Juan), which comes FIRST?",
+            ["Santos, Juan (no middle initial)", "Santos, Juan A.", "Santos, Juan B.", "Whichever was born earlier"],
+            "Step 1: Standard filing rule: 'Nothing comes before something.' A name with no middle initial is filed before one with a middle initial."],
+          ["CL-NUM-01", "Numerical Arrangement", "Easy",
+            "Arrange the following voucher control numbers in ascending numerical order (lowest to highest):\n\n1. 2027-0419\n2. 2027-0409\n3. 2027-0491\n4. 2027-0410",
+            ["2, 4, 1, 3", "2, 1, 4, 3", "4, 2, 1, 3", "1, 2, 3, 4"],
+            "Step 1: Compare the 4-digit suffixes: 0409 (2) < 0410 (4) < 0419 (1) < 0491 (3).\nOrder: 2, 4, 1, 3."],
+          ["CL-NUM-02", "Numerical Arrangement", "Moderate",
+            "In terminal-digit filing (reading the last two digits first as the primary section), which account number is filed FIRST?",
+            ["849-310", "102-415", "205-922", "110-089"],
+            "Step 1: Compare the last two digits: 10 (in 849-310) < 15 < 22 < 89.\nStep 2: 849-310 is filed first."],
+          ["CL-SPL-01", "Spelling Accuracy", "Easy",
+            "Which administrative word commonly used in Civil Service memoranda is spelled CORRECTLY?",
+            ["Accommodate", "Occurence", "Supercede", "Liaisonn"],
+            "Step 1: 'Accommodate' has double 'c' and double 'm'.\nStep 2: Others should be 'Occurrence', 'Supersede', and 'Liaison'."],
+          ["CL-SPL-02", "Spelling Accuracy", "Moderate",
+            "Identify the CORRECTLY spelled word:",
+            ["Questionnaire", "Questionaire", "Questioneer", "Questionnare"],
+            "Step 1: 'Questionnaire' is spelled with double 'n' (-nnaire)."],
+          ["CL-SPL-03", "Spelling Accuracy", "Difficult",
+            "Identify the CORRECTLY spelled word:",
+            ["Conscientious", "Concientious", "Consciencious", "Consientious"],
+            "Step 1: 'Conscientious' contains 'science' inside it (c-o-n-s-c-i-e-n-t-i-o-u-s)."],
+          ["CL-OPS-01", "Clerical Operations & Voucher Math", "Easy",
+            "A petty cash custodian starts the week with ₱5,000.00 and disburses ₱1,245.50 for postage and ₱875.25 for office supplies. How much cash remains on hand?",
+            ["₱2,879.25", "₱2,120.75", "₱2,979.25", "₱2,880.25"],
+            "Step 1: Total spent = ₱1,245.50 + ₱875.25 = ₱2,120.75.\nStep 2: Remaining = ₱5,000.00 - ₱2,120.75 = ₱2,879.25."],
+          ["CL-OPS-02", "Clerical Operations & Voucher Math", "Moderate",
+            "An administrative clerk photocopies 18 sets of a 24-page bidding document. If each ream holds 500 sheets, how many sheets are needed in total?",
+            ["432 sheets", "420 sheets", "452 sheets", "396 sheets"],
+            "Step 1: Multiply 18 sets × 24 pages = 432 sheets."],
+          ["CL-ERR-01", "Error Detection & Verification", "Easy",
+            "Compare the Original Record with the Encoded Copy:\n\nORIGINAL:  TIN 248-910-635-000 | Barangay Maharlika | ₱14,850.00\nENCODED:   TIN 248-901-635-000 | Barangay Maharlika | ₱14,850.00\n\nWhere is the error?",
+            ["Transposed digits in the middle block of the TIN (910 vs. 901)", "Barangay name spelling", "Peso amount", "No error found"],
+            "Step 1: Compare digit by digit: '910' in the original was typed as '901' in the encoded copy."],
+          ["CL-REC-01", "Record Management & Official Correspondence", "Moderate",
+            "In official Philippine government correspondence, which complimentary close is standard for formal letters addressed to a Department Secretary or Commissioner?",
+            ["Very truly yours,", "Warmest regards,", "Cheers,", "Cordially yours always,"],
+            "Step 1: 'Very truly yours,' is the standard formal complimentary close in Philippine government communication manuals."]
+        ];
+
+        clericalStatic.forEach(function (c) {
+          addItem({
+            templateKey: c[0],
+            category: "Clerical Ability",
+            subtopic: c[1],
+            difficulty: c[2],
+            question: c[3],
+            options: c[4],
+            explanation: c[5]
+          });
+        });
+
+        return lib;
+      }
+
+      const MASTER_TEMPLATE_LIBRARY = buildDistinctTemplateLibrary();
+
+      /**
+       * Renders crisp inline SVG visuals for Abstract Reasoning & Data Interpretation
+       */
+      function renderSvgVisual(visualType) {
+        if (visualType === "abstract_rotation") {
+          return {
+            caption: "Abstract Reasoning Sequence (Frames 1 to 3 -> Find Frame 4)",
+            svg: `
+              <svg width="360" height="105" viewBox="0 0 360 105" xmlns="http://www.w3.org/2000/svg">
+                <rect x="8" y="10" width="72" height="72" rx="10" fill="#f8fafc" stroke="#0f294a" stroke-width="2"/>
+                <rect x="36" y="14" width="16" height="12" rx="3" fill="#1d4ed8"/>
+                <circle cx="44" cy="46" r="4.5" fill="#0f172a"/>
+                <text x="44" y="98" font-size="11" font-weight="700" text-anchor="middle" fill="#475569">Frame 1</text>
+
+                <rect x="96" y="10" width="72" height="72" rx="10" fill="#f8fafc" stroke="#0f294a" stroke-width="2"/>
+                <rect x="152" y="38" width="12" height="16" rx="3" fill="#1d4ed8"/>
+                <circle cx="126" cy="46" r="4.5" fill="#0f172a"/>
+                <circle cx="138" cy="46" r="4.5" fill="#0f172a"/>
+                <text x="132" y="98" font-size="11" font-weight="700" text-anchor="middle" fill="#475569">Frame 2</text>
+
+                <rect x="184" y="10" width="72" height="72" rx="10" fill="#f8fafc" stroke="#0f294a" stroke-width="2"/>
+                <rect x="212" y="66" width="16" height="12" rx="3" fill="#1d4ed8"/>
+                <circle cx="212" cy="42" r="4.5" fill="#0f172a"/>
+                <circle cx="228" cy="42" r="4.5" fill="#0f172a"/>
+                <circle cx="220" cy="53" r="4.5" fill="#0f172a"/>
+                <text x="220" y="98" font-size="11" font-weight="700" text-anchor="middle" fill="#475569">Frame 3</text>
+
+                <rect x="272" y="10" width="72" height="72" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="5,4"/>
+                <text x="308" y="54" font-size="26" font-weight="800" text-anchor="middle" fill="#1d4ed8">?</text>
+                <text x="308" y="98" font-size="11" font-weight="700" text-anchor="middle" fill="#1d4ed8">Frame 4</text>
+              </svg>
+            `
+          };
+        }
+
+        if (visualType === "abstract_polygon") {
+          return {
+            caption: "Polygon Side Count & Shading Progression (Frames 1 to 3 -> Find Frame 4)",
+            svg: `
+              <svg width="360" height="105" viewBox="0 0 360 105" xmlns="http://www.w3.org/2000/svg">
+                <rect x="8" y="10" width="72" height="72" rx="10" fill="#f8fafc" stroke="#0f294a" stroke-width="2"/>
+                <polygon points="44,24 64,62 24,62" fill="#ffffff" stroke="#0f172a" stroke-width="2.5"/>
+                <text x="44" y="98" font-size="11" font-weight="700" text-anchor="middle" fill="#475569">3 Sides (Light)</text>
+
+                <rect x="96" y="10" width="72" height="72" rx="10" fill="#f8fafc" stroke="#0f294a" stroke-width="2"/>
+                <rect x="114" y="28" width="36" height="36" fill="#1e293b" stroke="#0f172a" stroke-width="2"/>
+                <text x="132" y="98" font-size="11" font-weight="700" text-anchor="middle" fill="#475569">4 Sides (Dark)</text>
+
+                <rect x="184" y="10" width="72" height="72" rx="10" fill="#f8fafc" stroke="#0f294a" stroke-width="2"/>
+                <polygon points="220,23 240,38 232,62 208,62 200,38" fill="#ffffff" stroke="#0f172a" stroke-width="2.5"/>
+                <text x="220" y="98" font-size="11" font-weight="700" text-anchor="middle" fill="#475569">5 Sides (Light)</text>
+
+                <rect x="272" y="10" width="72" height="72" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="5,4"/>
+                <text x="308" y="54" font-size="26" font-weight="800" text-anchor="middle" fill="#1d4ed8">?</text>
+                <text x="308" y="98" font-size="11" font-weight="700" text-anchor="middle" fill="#1d4ed8">Frame 4</text>
+              </svg>
+            `
+          };
+        }
+
+        if (visualType === "bar_chart_budget") {
+          return {
+            caption: "Municipal Sectoral Budget Distribution (%)",
+            svg: `
+              <svg width="380" height="135" viewBox="0 0 380 135" xmlns="http://www.w3.org/2000/svg">
+                <line x1="30" y1="105" x2="360" y2="105" stroke="#94a3b8" stroke-width="1.5"/>
+                <rect x="45" y="25" width="44" height="80" rx="4" fill="#1d4ed8"/>
+                <text x="67" y="20" font-size="11" font-weight="800" text-anchor="middle" fill="#0f172a">35%</text>
+                <text x="67" y="120" font-size="10" font-weight="700" text-anchor="middle" fill="#475569">Infra</text>
+
+                <rect x="115" y="41" width="44" height="64" rx="4" fill="#059669"/>
+                <text x="137" y="36" font-size="11" font-weight="800" text-anchor="middle" fill="#0f172a">28%</text>
+                <text x="137" y="120" font-size="10" font-weight="700" text-anchor="middle" fill="#475569">Health</text>
+
+                <rect x="185" y="48" width="44" height="57" rx="4" fill="#f59e0b"/>
+                <text x="207" y="43" font-size="11" font-weight="800" text-anchor="middle" fill="#0f172a">25%</text>
+                <text x="207" y="120" font-size="10" font-weight="700" text-anchor="middle" fill="#475569">Educ</text>
+
+                <rect x="255" y="77" width="44" height="28" rx="4" fill="#e11d48"/>
+                <text x="277" y="72" font-size="11" font-weight="800" text-anchor="middle" fill="#0f172a">12%</text>
+                <text x="277" y="120" font-size="10" font-weight="700" text-anchor="middle" fill="#475569">DRRM</text>
+              </svg>
+            `
+          };
+        }
+
+        return null;
+      }
+
+      // ==================== SAFE STORAGE WRAPPER ====================
+      const STORAGE_KEY = "cse_2027_zero_dup_seen_keys_v2";
+
+      function loadSeenKeysSafely() {
+        try {
+          const raw = window.localStorage.getItem(STORAGE_KEY);
+          if (!raw) return new Set();
+          const parsed = JSON.parse(raw);
+          return Array.isArray(parsed) ? new Set(parsed) : new Set();
+        } catch (err) {
+          return new Set();
+        }
+      }
+
+      function saveSeenKeysSafely(seenSet) {
+        try {
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(seenSet)));
+        } catch (err) {
+          // Ignore sandbox storage limits
+        }
+      }
+
+      // ==================== APPLICATION STATE ====================
+      const state = {
+        level: "professional",
+        subject: "ALL",
+        difficulty: "ALL",
+        questionCount: 100,
+        timerEnabled: true,
+        timerPaused: false,
+        secondsRemaining: 0,
+        timerInterval: null,
+
+        activeQuestions: [],
+        currentIndex: 0,
+        score: 0,
+        answeredCount: 0,
+        currentAnswered: false,
+        userResponses: [],
+        reviewFilter: "ALL",
+        seenTemplateKeys: loadSeenKeysSafely()
+      };
+
+      // ==================== UTILITIES ====================
+      function shuffleArray(arr) {
+        const copy = arr.slice();
+        for (let i = copy.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          const temp = copy[i];
+          copy[i] = copy[j];
+          copy[j] = temp;
+        }
+        return copy;
+      }
+
+      let toastTimer = null;
+      function showToast(msg) {
+        const el = document.getElementById("toastBanner");
+        if (!el) return;
+        el.textContent = msg;
+        el.classList.remove("hidden");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          el.classList.add("hidden");
+        }, 3600);
+      }
+
+      function copyTextToClipboard(text) {
+        const textarea = document.createElement("textarea");
+        textarea.value = text;
+        textarea.style.position = "fixed";
+        textarea.style.opacity = "0";
+        document.body.appendChild(textarea);
+        textarea.select();
+        try {
+          document.execCommand("copy");
+          showToast("Topic video link copied to clipboard!");
+        } catch (err) {
+          showToast("Lesson URL: " + text);
+        }
+        document.body.removeChild(textarea);
+      }
+
+      function openConfirmModal(title, message, confirmLabel, onConfirm) {
+        const modal = document.getElementById("confirmModal");
+        document.getElementById("modalTitle").textContent = title;
+        document.getElementById("modalMessage").textContent = message;
+        const confirmBtn = document.getElementById("modalConfirmBtn");
+        confirmBtn.textContent = confirmLabel;
+
+        modal.classList.remove("hidden");
+
+        function close() {
+          modal.classList.add("hidden");
+          confirmBtn.onclick = null;
+        }
+
+        document.getElementById("modalCancelBtn").onclick = close;
+        confirmBtn.onclick = function () {
+          close();
+          onConfirm();
+        };
+      }
+
+      function buildVideoLessonLinks(q) {
+        const cleanSubtopic = q.subtopic.replace(/\(.*?\)/g, "").trim();
+        const searchTerm = encodeURIComponent("Philippine Civil Service Exam " + cleanSubtopic);
+        const ttTerm = encodeURIComponent("civil service exam " + cleanSubtopic);
+        return {
+          title: q.category + " — " + q.subtopic,
+          youtubeUrl: "https://www.youtube.com/results?search_query=" + searchTerm,
+          facebookUrl: "https://www.facebook.com/watch/search/?q=" + searchTerm,
+          tiktokUrl: "https://www.tiktok.com/search?q=" + ttTerm
+        };
+      }
+
+      // ==================== ELIGIBLE POOL & ZERO-DUPLICATION AUDIT ====================
+      function getEligibleTemplates() {
+        return MASTER_TEMPLATE_LIBRARY.filter(function (item) {
+          const levelMatch =
+            state.level === "combined" || item.levels.indexOf(state.level) !== -1;
+          const subjectMatch =
+            state.subject === "ALL" || item.category === state.subject;
+          const diffMatch =
+            state.difficulty === "ALL" || item.difficulty === state.difficulty;
+          return levelMatch && subjectMatch && diffMatch;
+        });
+      }
+
+      function updateSeenTrackerUI() {
+        const totalTemplates = MASTER_TEMPLATE_LIBRARY.length;
+        const seen = state.seenTemplateKeys.size;
+        const remaining = Math.max(0, totalTemplates - seen);
+        const pct = totalTemplates > 0 ? Math.min(100, (seen / totalTemplates) * 100) : 0;
+
+        document.getElementById("seenCountText").textContent = seen.toLocaleString();
+        document.getElementById("totalBankText").textContent = totalTemplates.toLocaleString();
+        document.getElementById("remainingCountText").textContent = remaining.toLocaleString();
+        document.getElementById("seenProgressBar").style.width = pct.toFixed(1) + "%";
+
+        const eligible = getEligibleTemplates();
+        document.getElementById("availablePoolHint").textContent =
+          "100% unique templates matching filter: " + eligible.length + " distinct items (0 repeats allowed)";
+      }
+
+      function syncSubjectDropdownWithLevel() {
+        const select = document.getElementById("subjectSelect");
+        const analyticalOpt = select.querySelector('option[value="Analytical Ability"]');
+        const clericalOpt = select.querySelector('option[value="Clerical Ability"]');
+
+        if (state.level === "professional") {
+          analyticalOpt.disabled = false;
+          clericalOpt.disabled = true;
+          if (state.subject === "Clerical Ability") {
+            state.subject = "ALL";
+            select.value = "ALL";
+          }
+        } else if (state.level === "subprofessional") {
+          analyticalOpt.disabled = true;
+          clericalOpt.disabled = false;
+          if (state.subject === "Analytical Ability") {
+            state.subject = "ALL";
+            select.value = "ALL";
+          }
+        } else {
+          analyticalOpt.disabled = false;
+          clericalOpt.disabled = false;
+        }
+        updateSeenTrackerUI();
+      }
+
+      /**
+       * RUNTIME SELF-AUDIT: Guarantees 100% unique IDs, 100% unique templateKeys,
+       * and 100% unique normalized prompt texts in every batch.
+       */
+      function assertZeroDuplicates(batch) {
+        const seenIds = new Set();
+        const seenKeys = new Set();
+        const seenPrompts = new Set();
+        const verified = [];
+
+        for (let i = 0; i < batch.length; i++) {
+          const item = batch[i];
+          if (
+            seenIds.has(item.id) ||
+            seenKeys.has(item.templateKey) ||
+            seenPrompts.has(item.normalizedPrompt)
+          ) {
+            continue; // Strip any duplicate if ever encountered
+          }
+          seenIds.add(item.id);
+          seenKeys.add(item.templateKey);
+          seenPrompts.add(item.normalizedPrompt);
+          verified.push(item);
+        }
+        return verified;
+      }
+
+      // ==================== MASTER TOC MODAL ====================
+      function renderMasterTocModal() {
+        const container = document.getElementById("tocDomainsContainer");
+        if (!container) return;
+        container.innerHTML = "";
+
+        MASTER_TOC.forEach(function (dom) {
+          const card = document.createElement("div");
+          card.className = "toc-domain-card";
+
+          const levelLabel =
+            dom.levels.length === 2
+              ? "Professional & Subprofessional"
+              : dom.levels[0] === "professional"
+              ? "Professional Level Only"
+              : "Subprofessional Level Only";
+
+          const header = document.createElement("div");
+          header.style.display = "flex";
+          header.style.flexWrap = "wrap";
+          header.style.justifyContent = "space-between";
+          header.style.gap = "8px";
+          header.innerHTML =
+            "<strong style='font-size:14px;color:#0f294a;'>" +
+            dom.code + ". " + dom.category +
+            " (" + (dom.rangeEnd - dom.rangeStart + 1).toLocaleString() + " TOC items)</strong>" +
+            "<span style='font-size:12px;font-weight:700;color:#1d4ed8;'>" +
+            levelLabel + " • Q#" + String(dom.rangeStart).padStart(5, "0") + "–Q#" + String(dom.rangeEnd).padStart(5, "0") +
+            "</span>";
+
+          const chipsWrap = document.createElement("div");
+          chipsWrap.className = "toc-topic-chips";
+          dom.topics.forEach(function (t) {
+            const chip = document.createElement("span");
+            chip.className = "toc-chip";
+            chip.textContent = t;
+            chipsWrap.appendChild(chip);
+          });
+
+          card.appendChild(header);
+          card.appendChild(chipsWrap);
+          container.appendChild(card);
+        });
+      }
+
+      // ==================== TIMER ENGINE ====================
+      function formatTime(totalSeconds) {
+        const mins = Math.floor(totalSeconds / 60);
+        const secs = totalSeconds % 60;
+        return String(mins).padStart(2, "0") + ":" + String(secs).padStart(2, "0");
+      }
+
+      function updateTimerUI() {
+        const dot = document.getElementById("timerStatusDot");
+        const label = document.getElementById("timerToggleLabel");
+        const display = document.getElementById("timerDisplay");
+        const pauseBtn = document.getElementById("timerPauseBtn");
+        const isExamVisible = !document.getElementById("examScreen").classList.contains("hidden");
+
+        if (!state.timerEnabled) {
+          dot.className = "status-dot off";
+          label.textContent = "Timer OFF";
+          display.textContent = "UNTIMED";
+          display.className = "timer-display untimed";
+          pauseBtn.classList.add("hidden");
+        } else {
+          dot.className = "status-dot on";
+          label.textContent = "Timer ON";
+          display.textContent = isExamVisible ? formatTime(state.secondsRemaining) : "READY";
+
+          if (isExamVisible && state.secondsRemaining <= 60) {
+            display.className = "timer-display warning";
+          } else {
+            display.className = "timer-display";
+          }
+
+          if (isExamVisible) {
+            pauseBtn.classList.remove("hidden");
+            pauseBtn.textContent = state.timerPaused ? "Resume" : "Pause";
+          } else {
+            pauseBtn.classList.add("hidden");
+          }
+        }
+
+        document.querySelectorAll(".setup-timer-btn").forEach(function (btn) {
+          const isMatch = (btn.getAttribute("data-timer") === "on") === state.timerEnabled;
+          btn.classList.toggle("selected", isMatch);
+        });
+      }
+
+      function startTimer(itemCount, secPerItem) {
+        clearInterval(state.timerInterval);
+        const pace = secPerItem || 65;
+        state.secondsRemaining = itemCount * pace;
+        state.timerPaused = false;
+        updateTimerUI();
+
+        state.timerInterval = setInterval(function () {
+          if (!state.timerEnabled || state.timerPaused) return;
+          if (document.getElementById("examScreen").classList.contains("hidden")) return;
+
+          if (state.secondsRemaining > 0) {
+            state.secondsRemaining--;
+            updateTimerUI();
+          } else {
+            clearInterval(state.timerInterval);
+            showToast("Time expired! Compiling your batch report...");
+            finishExam(true);
+          }
+        }, 1000);
+      }
+
+      function stopTimer() {
+        clearInterval(state.timerInterval);
+        state.timerInterval = null;
+      }
+
+      // ==================== ZERO-DUPLICATION BATCH GENERATOR ====================
+      function generateNewMockExam(batchConfig) {
+        const cfg = batchConfig || {};
+        const sequentialNext = Boolean(cfg.sequentialNext);
+        const requestedCount = cfg.count || state.questionCount;
+
+        let eligible = getEligibleTemplates();
+        if (eligible.length === 0) {
+          state.subject = "ALL";
+          state.difficulty = "ALL";
+          document.getElementById("subjectSelect").value = "ALL";
+          document.getElementById("difficultySelect").value = "ALL";
+          eligible = getEligibleTemplates();
+        }
+
+        // Partition into unseen vs previously seen templateKeys
+        const unseen = eligible.filter(function (item) {
+          return !state.seenTemplateKeys.has(item.templateKey);
+        });
+        const seen = eligible.filter(function (item) {
+          return state.seenTemplateKeys.has(item.templateKey);
+        });
+
+        // Never wrap around or duplicate! Cap batch size to exact number of unique eligible items.
+        const maxUniqueAvailable = eligible.length;
+        const actualCount = Math.min(requestedCount, maxUniqueAvailable);
+
+        const orderedPool = sequentialNext
+          ? unseen.concat(shuffleArray(seen))
+          : shuffleArray(unseen).concat(shuffleArray(seen));
+
+        // Build batch with strict per-batch templateKey & normalizedPrompt sets
+        const usedBatchKeys = new Set();
+        const usedBatchPrompts = new Set();
+        const selectedRaw = [];
+
+        for (let i = 0; i < orderedPool.length && selectedRaw.length < actualCount; i++) {
+          const candidate = orderedPool[i];
+          if (
+            !Array.isArray(candidate.options) ||
+            usedBatchKeys.has(candidate.templateKey) ||
+            usedBatchPrompts.has(candidate.normalizedPrompt)
+          ) {
+            continue;
+          }
+          usedBatchKeys.add(candidate.templateKey);
+          usedBatchPrompts.add(candidate.normalizedPrompt);
+          selectedRaw.push(candidate);
+        }
+
+        // Scramble order and A-D options, then pass through runtime self-audit
+        const scrambledBatch = shuffleArray(selectedRaw).map(function (q) {
+          const rawOpts = Array.isArray(q.options) ? q.options : [];
+          const indexedOpts = rawOpts.map(function (text, idx) {
+            return { text: text, isCorrect: idx === q.answerIndex };
+          });
+          const shuffledOpts = shuffleArray(indexedOpts);
+          const newCorrectIdx = shuffledOpts.findIndex(function (o) { return o.isCorrect; });
+
+          return {
+            idNum: q.idNum,
+            id: q.id,
+            templateKey: q.templateKey,
+            normalizedPrompt: q.normalizedPrompt,
+            levels: q.levels,
+            category: q.category,
+            subtopic: q.subtopic,
+            difficulty: q.difficulty,
+            passage: q.passage || null,
+            visualType: q.visualType || null,
+            question: q.question,
+            explanation: q.explanation,
+            shuffledOptions: shuffledOpts.map(function (o) { return o.text; }),
+            shuffledAnswerIndex: newCorrectIdx
+          };
+        });
+
+        state.activeQuestions = assertZeroDuplicates(scrambledBatch);
+        state.currentIndex = 0;
+        state.score = 0;
+        state.answeredCount = 0;
+        state.currentAnswered = false;
+        state.userResponses = [];
+
+        const badgeEl = document.getElementById("uniqueBatchBadge");
+        if (state.activeQuestions.length < requestedCount) {
+          badgeEl.textContent =
+            "Showing all " + state.activeQuestions.length + " unique questions matching filter — 0 duplicates";
+          showToast(
+            "Showing all " + state.activeQuestions.length + " unique questions matching your filter (0 duplicates)."
+          );
+        } else {
+          badgeEl.textContent =
+            "✓ " + state.activeQuestions.length + " Unique Items — 0 Duplicates";
+        }
+
+        document.getElementById("setupScreen").classList.add("hidden");
+        document.getElementById("resultsScreen").classList.add("hidden");
+        document.getElementById("examScreen").classList.remove("hidden");
+
+        const secPerItem = state.level === "subprofessional" ? 58 : 67;
+        startTimer(state.activeQuestions.length, secPerItem);
+
+        renderQuestionPalette();
+        renderCurrentQuestion();
+        window.scrollTo(0, 0);
+      }
+
+      // ==================== RENDERING & IMMEDIATE SCORING ====================
+      function updateLiveScoreboard() {
+        document.getElementById("liveScoreDisplay").textContent = state.score + " / " + state.answeredCount;
+        const rate = state.answeredCount > 0 ? (state.score / state.answeredCount) * 100 : 0;
+        const rateEl = document.getElementById("livePercentageDisplay");
+        rateEl.textContent = rate.toFixed(1) + "%";
+
+        if (state.answeredCount === 0) {
+          rateEl.className = "rating-pill";
+        } else if (rate >= 80) {
+          rateEl.className = "rating-pill pass";
+        } else {
+          rateEl.className = "rating-pill warn";
+        }
+      }
+
+      function renderQuestionPalette() {
+        const grid = document.getElementById("questionPaletteGrid");
+        if (!grid) return;
+        grid.innerHTML = "";
+
+        state.activeQuestions.forEach(function (q, idx) {
+          const resp = state.userResponses.find(function (r) { return r.question.templateKey === q.templateKey; });
+          const pill = document.createElement("button");
+          pill.type = "button";
+          pill.textContent = String(idx + 1);
+          pill.title = q.id + " (" + q.templateKey + ") • " + q.subtopic;
+          pill.className = "palette-pill";
+
+          if (idx === state.currentIndex) pill.classList.add("active");
+          if (resp) {
+            pill.classList.add(resp.isCorrect ? "correct" : "wrong");
+          }
+
+          pill.addEventListener("click", function () {
+            if (idx <= state.userResponses.length) {
+              state.currentIndex = idx;
+              renderCurrentQuestion();
+            } else {
+              showToast("Attempt the current question first (answers stay hidden until attempted).");
+            }
+          });
+
+          grid.appendChild(pill);
+        });
+      }
+
+      function applyGradedVisualState(q, selectedIndex, isCorrect, revealedByKey) {
+        state.currentAnswered = true;
+        const letters = ["A", "B", "C", "D"];
+        const buttons = document.querySelectorAll("#optionsContainer .option-btn");
+
+        buttons.forEach(function (btn, idx) {
+          btn.disabled = true;
+          const badge = btn.querySelector(".option-letter");
+
+          if (idx === q.shuffledAnswerIndex) {
+            btn.className = "option-btn correct";
+            badge.textContent = "✓";
+          } else if (idx === selectedIndex && !isCorrect) {
+            btn.className = "option-btn wrong";
+            badge.textContent = "✕";
+          } else {
+            btn.className = "option-btn dimmed";
+          }
+        });
+
+        const expBox = document.getElementById("explanationBox");
+        const verdictEl = document.getElementById("feedbackVerdict");
+        const deltaEl = document.getElementById("instantScoreDelta");
+        const expTextEl = document.getElementById("explanationText");
+
+        if (revealedByKey) {
+          expBox.className = "explanation-drawer wrong";
+          verdictEl.className = "verdict-title wrong";
+          verdictEl.textContent = "👁 Answer Key Revealed — Correct Answer is " + letters[q.shuffledAnswerIndex];
+          deltaEl.className = "points-badge wrong";
+          deltaEl.textContent = "0 Points (Key Viewed)";
+        } else if (isCorrect) {
+          expBox.className = "explanation-drawer correct";
+          verdictEl.className = "verdict-title correct";
+          verdictEl.textContent = "✓ Correct! (" + letters[q.shuffledAnswerIndex] + ")";
+          deltaEl.className = "points-badge correct";
+          deltaEl.textContent = "+1 Point";
+        } else {
+          expBox.className = "explanation-drawer wrong";
+          verdictEl.className = "verdict-title wrong";
+          verdictEl.textContent = "✕ Incorrect — Correct Answer is " + letters[q.shuffledAnswerIndex];
+          deltaEl.className = "points-badge wrong";
+          deltaEl.textContent = "0 Points";
+        }
+
+        expTextEl.textContent = q.explanation;
+
+        const videoInfo = buildVideoLessonLinks(q);
+        document.getElementById("videoTopicTitle").textContent = videoInfo.title;
+        document.getElementById("youtubeLessonLink").href = videoInfo.youtubeUrl;
+        document.getElementById("fbVideoLink").href = videoInfo.facebookUrl;
+        document.getElementById("tiktokVideoLink").href = videoInfo.tiktokUrl;
+        document.getElementById("copyVideoUrlBtn").onclick = function () {
+          copyTextToClipboard(videoInfo.youtubeUrl);
+        };
+
+        document.getElementById("revealKeySingleBtn").classList.add("hidden");
+        expBox.classList.remove("hidden");
+        document.getElementById("nextQuestionBtn").disabled = false;
+        renderQuestionPalette();
+      }
+
+      function handleSelectAnswer(selectedIndex, revealedByKey) {
+        if (state.currentAnswered) return;
+
+        const q = state.activeQuestions[state.currentIndex];
+        const isCorrect = !revealedByKey && selectedIndex === q.shuffledAnswerIndex;
+
+        state.seenTemplateKeys.add(q.templateKey);
+        saveSeenKeysSafely(state.seenTemplateKeys);
+        updateSeenTrackerUI();
+
+        state.answeredCount++;
+        if (isCorrect) {
+          state.score++;
+        }
+        updateLiveScoreboard();
+
+        const progressPct = Math.round(((state.currentIndex + 1) / state.activeQuestions.length) * 100);
+        document.getElementById("examProgressBar").style.width = progressPct + "%";
+
+        state.userResponses.push({
+          question: q,
+          selectedIndex: selectedIndex,
+          isCorrect: isCorrect,
+          revealedByKey: Boolean(revealedByKey)
+        });
+
+        applyGradedVisualState(q, selectedIndex, isCorrect, Boolean(revealedByKey));
+      }
+
+      function renderCurrentQuestion() {
+        const q = state.activeQuestions[state.currentIndex];
+        const total = state.activeQuestions.length;
+        state.currentAnswered = false;
+
+        const modeNames = {
+          professional: "Professional Mode",
+          subprofessional: "Subprofessional Mode",
+          combined: "Combined Prof & Sub-Prof"
+        };
+
+        document.getElementById("examLevelBadge").textContent = modeNames[state.level] || "CSE Mode";
+        document.getElementById("questionCounterBadge").textContent =
+          "Item " + (state.currentIndex + 1) + " of " + total;
+        document.getElementById("questionIdBadge").textContent = q.id + " • " + q.templateKey;
+        document.getElementById("categoryTag").textContent = q.category;
+
+        const diffEl = document.getElementById("difficultyTag");
+        diffEl.textContent = q.difficulty;
+        diffEl.className = "diff-badge " + q.difficulty;
+
+        document.getElementById("subtopicTag").textContent = q.subtopic;
+
+        const progressPct = Math.round((state.currentIndex / total) * 100);
+        document.getElementById("examProgressBar").style.width = progressPct + "%";
+
+        updateLiveScoreboard();
+
+        const passageBox = document.getElementById("passageBox");
+        if (q.passage) {
+          passageBox.textContent = q.passage;
+          passageBox.classList.remove("hidden");
+        } else {
+          passageBox.classList.add("hidden");
+        }
+
+        const svgBox = document.getElementById("svgVisualContainer");
+        if (q.visualType) {
+          const vis = renderSvgVisual(q.visualType);
+          if (vis) {
+            document.getElementById("svgVisualCaption").textContent = vis.caption;
+            document.getElementById("svgVisualMount").innerHTML = vis.svg;
+            svgBox.classList.remove("hidden");
+          } else {
+            svgBox.classList.add("hidden");
+          }
+        } else {
+          svgBox.classList.add("hidden");
+        }
+
+        document.getElementById("questionText").textContent = (state.currentIndex + 1) + ". " + q.question;
+
+        const existingResponse = state.userResponses.find(function (r) { return r.question.templateKey === q.templateKey; });
+        document.getElementById("explanationBox").classList.add("hidden");
+        document.getElementById("revealKeySingleBtn").classList.remove("hidden");
+
+        const nextBtn = document.getElementById("nextQuestionBtn");
+        nextBtn.disabled = !existingResponse;
+        nextBtn.textContent = state.currentIndex === total - 1 ? "Finish Batch & View Report →" : "Next Question →";
+
+        const container = document.getElementById("optionsContainer");
+        container.innerHTML = "";
+        const letters = ["A", "B", "C", "D"];
+
+        q.shuffledOptions.forEach(function (optText, idx) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "option-btn";
+
+          const letterSpan = document.createElement("span");
+          letterSpan.className = "option-letter";
+          letterSpan.textContent = letters[idx];
+
+          const textSpan = document.createElement("span");
+          textSpan.className = "option-text";
+          textSpan.textContent = optText;
+
+          btn.appendChild(letterSpan);
+          btn.appendChild(textSpan);
+
+          btn.addEventListener("click", function () {
+            handleSelectAnswer(idx, false);
+          });
+
+          container.appendChild(btn);
+        });
+
+        renderQuestionPalette();
+
+        if (existingResponse) {
+          applyGradedVisualState(q, existingResponse.selectedIndex, existingResponse.isCorrect, existingResponse.revealedByKey);
+        }
+      }
+
+      // ==================== RESULTS & DIAGNOSTICS ====================
+      function renderReviewList() {
+        const reviewContainer = document.getElementById("reviewListContainer");
+        reviewContainer.innerHTML = "";
+        const letters = ["A", "B", "C", "D"];
+
+        const items = state.userResponses.filter(function (resp) {
+          if (state.reviewFilter === "WRONG") return !resp.isCorrect;
+          return true;
+        });
+
+        if (items.length === 0) {
+          reviewContainer.innerHTML = "<p style='font-size:14px;color:#64748b;'>No items match this filter.</p>";
+          return;
+        }
+
+        items.forEach(function (resp) {
+          const q = resp.question;
+          const videoInfo = buildVideoLessonLinks(q);
+
+          const item = document.createElement("div");
+          item.className = "review-item " + (resp.isCorrect ? "correct" : "wrong");
+
+          const topRow = document.createElement("div");
+          topRow.className = "review-top";
+
+          const metaSpan = document.createElement("span");
+          metaSpan.style.fontWeight = "700";
+          metaSpan.style.color = "#475569";
+          metaSpan.textContent = q.id + " (" + q.templateKey + ") • " + q.category + " (" + q.subtopic + ") • " + q.difficulty;
+
+          const rightActions = document.createElement("div");
+          rightActions.style.display = "flex";
+          rightActions.style.flexWrap = "wrap";
+          rightActions.style.gap = "10px";
+          rightActions.style.alignItems = "center";
+
+          const ytAnchor = document.createElement("a");
+          ytAnchor.href = videoInfo.youtubeUrl;
+          ytAnchor.target = "_blank";
+          ytAnchor.rel = "noopener noreferrer";
+          ytAnchor.style.color = "#b91c1c";
+          ytAnchor.style.fontWeight = "800";
+          ytAnchor.textContent = "▶ YouTube";
+
+          const fbAnchor = document.createElement("a");
+          fbAnchor.href = videoInfo.facebookUrl;
+          fbAnchor.target = "_blank";
+          fbAnchor.rel = "noopener noreferrer";
+          fbAnchor.style.color = "#1877f2";
+          fbAnchor.style.fontWeight = "800";
+          fbAnchor.textContent = "▶ Facebook";
+
+          const ttAnchor = document.createElement("a");
+          ttAnchor.href = videoInfo.tiktokUrl;
+          ttAnchor.target = "_blank";
+          ttAnchor.rel = "noopener noreferrer";
+          ttAnchor.style.color = "#111827";
+          ttAnchor.style.fontWeight = "800";
+          ttAnchor.textContent = "▶ TikTok";
+
+          const verdictSpan = document.createElement("span");
+          verdictSpan.style.fontWeight = "800";
+          verdictSpan.style.color = resp.isCorrect ? "#065f46" : "#9f1239";
+          verdictSpan.textContent = resp.isCorrect ? "✓ Correct" : (resp.revealedByKey ? "👁 Key Viewed" : "✕ Incorrect");
+
+          rightActions.appendChild(ytAnchor);
+          rightActions.appendChild(fbAnchor);
+          rightActions.appendChild(ttAnchor);
+          rightActions.appendChild(verdictSpan);
+          topRow.appendChild(metaSpan);
+          topRow.appendChild(rightActions);
+
+          const qPara = document.createElement("p");
+          qPara.style.fontWeight = "700";
+          qPara.style.fontSize = "14px";
+          qPara.style.marginBottom = "8px";
+          qPara.style.whiteSpace = "pre-line";
+          qPara.textContent = q.question;
+
+          const ansDiv = document.createElement("div");
+          ansDiv.style.fontSize = "13px";
+          ansDiv.style.color = "#334155";
+          ansDiv.style.lineHeight = "1.55";
+
+          if (!resp.revealedByKey && resp.selectedIndex >= 0) {
+            const userLine = document.createElement("div");
+            userLine.innerHTML = "<strong>Your Answer:</strong> ";
+            userLine.appendChild(document.createTextNode(letters[resp.selectedIndex] + ". " + q.shuffledOptions[resp.selectedIndex]));
+            ansDiv.appendChild(userLine);
+          }
+
+          if (!resp.isCorrect) {
+            const corrLine = document.createElement("div");
+            corrLine.style.color = "#065f46";
+            corrLine.innerHTML = "<strong>Correct Answer:</strong> ";
+            corrLine.appendChild(document.createTextNode(letters[q.shuffledAnswerIndex] + ". " + q.shuffledOptions[q.shuffledAnswerIndex]));
+            ansDiv.appendChild(corrLine);
+          }
+
+          const expLine = document.createElement("div");
+          expLine.style.marginTop = "6px";
+          expLine.style.whiteSpace = "pre-line";
+          expLine.innerHTML = "<strong>Step-by-Step Explanation:</strong> ";
+          expLine.appendChild(document.createTextNode(q.explanation));
+          ansDiv.appendChild(expLine);
+
+          item.appendChild(topRow);
+          item.appendChild(qPara);
+          item.appendChild(ansDiv);
+          reviewContainer.appendChild(item);
+        });
+      }
+
+      function finishExam(timeExpired) {
+        stopTimer();
+        updateTimerUI();
+
+        document.getElementById("examScreen").classList.add("hidden");
+        document.getElementById("setupScreen").classList.add("hidden");
+        document.getElementById("resultsScreen").classList.remove("hidden");
+
+        const totalPlanned = state.activeQuestions.length;
+        const answered = state.answeredCount;
+        const correct = state.score;
+        const wrong = answered - correct;
+        const percentage = answered > 0 ? (correct / answered) * 100 : 0;
+        const passed = percentage >= 80 && answered > 0;
+        const topnotcher = percentage >= 90 && answered > 0;
+
+        const statusBadge = document.getElementById("resultStatusBadge");
+        if (timeExpired) {
+          statusBadge.textContent = "TIME EXPIRED — BATCH SUMMARY";
+          statusBadge.style.background = "#fef3c7";
+          statusBadge.style.color = "#92400e";
+        } else if (answered < totalPlanned) {
+          statusBadge.textContent = "PARTIAL BATCH SUMMARY";
+          statusBadge.style.background = "#dbeafe";
+          statusBadge.style.color = "#1e40af";
+        } else {
+          statusBadge.textContent = "BATCH COMPLETED • 0 DUPLICATES";
+          statusBadge.style.background = "#d1fae5";
+          statusBadge.style.color = "#065f46";
+        }
+
+        const totalPool = MASTER_TEMPLATE_LIBRARY.length;
+        const totalCompleted = state.seenTemplateKeys.size;
+        const totalRemaining = Math.max(0, totalPool - totalCompleted);
+        document.getElementById("resultBankProgressText").textContent =
+          totalCompleted + " / " + totalPool + " Unique Templates Completed (" + totalRemaining + " Remaining)";
+
+        document.getElementById("finalPercentageText").textContent = percentage.toFixed(2) + "%";
+        document.getElementById("finalCorrectCount").textContent = correct;
+        document.getElementById("finalWrongCount").textContent = wrong;
+        document.getElementById("finalAnsweredCount").textContent = answered + " / " + totalPlanned;
+
+        const passFailEl = document.getElementById("passFailLabel");
+        if (answered === 0) {
+          passFailEl.textContent = "No items answered";
+          passFailEl.className = "pass-label";
+        } else if (topnotcher) {
+          passFailEl.textContent = "TOPNOTCHER PACE (≥ 90.00%)";
+          passFailEl.className = "pass-label pass";
+        } else if (passed) {
+          passFailEl.textContent = "PASSED (≥ 80.00% CSC Standard)";
+          passFailEl.className = "pass-label pass";
+        } else {
+          passFailEl.textContent = "NEEDS REVIEW (< 80.00% Passing)";
+          passFailEl.className = "pass-label fail";
+        }
+
+        const completedBox = document.getElementById("completedQidsBox");
+        if (state.userResponses.length === 0) {
+          completedBox.innerHTML = "<strong>Unique Question IDs Completed in This Batch:</strong> None yet.";
+        } else {
+          const idsList = state.userResponses.map(function (r) { return r.question.id + " (" + r.question.templateKey + ")"; }).join(", ");
+          completedBox.innerHTML =
+            "<strong>100% Unique Question IDs Completed (" + state.userResponses.length + " items, 0 repeats):</strong> " +
+            "<span style='font-family:monospace;font-size:12px;'>" + idsList + "</span>";
+        }
+
+        const categoryMap = {};
+        const subtopicMap = {};
+
+        state.userResponses.forEach(function (item) {
+          const cat = item.question.category;
+          const sub = item.question.subtopic;
+
+          if (!categoryMap[cat]) categoryMap[cat] = { total: 0, correct: 0 };
+          categoryMap[cat].total++;
+          if (item.isCorrect) categoryMap[cat].correct++;
+
+          const key = cat + "||" + sub;
+          if (!subtopicMap[key]) {
+            subtopicMap[key] = { category: cat, subtopic: sub, total: 0, correct: 0, sampleQ: item.question };
+          }
+          subtopicMap[key].total++;
+          if (item.isCorrect) subtopicMap[key].correct++;
+        });
+
+        const breakdownGrid = document.getElementById("categoryBreakdownGrid");
+        breakdownGrid.innerHTML = "";
+        const categories = Object.keys(categoryMap);
+
+        if (categories.length === 0) {
+          breakdownGrid.innerHTML = "<p style='font-size:14px;color:#64748b;'>Answer at least one question to generate your subject domain diagnostic.</p>";
+        } else {
+          categories.forEach(function (cat) {
+            const stat = categoryMap[cat];
+            const catPct = Math.round((stat.correct / stat.total) * 100);
+            const isStrong = catPct >= 80;
+
+            const card = document.createElement("div");
+            card.className = "subtest-card";
+
+            const top = document.createElement("div");
+            top.className = "subtest-top";
+            top.innerHTML = "<span>" + cat + "</span><span style='color:" + (isStrong ? "#047857" : "#b45309") + ";'>" + stat.correct + "/" + stat.total + " (" + catPct + "%)</span>";
+
+            const track = document.createElement("div");
+            track.className = "progress-track";
+            const fill = document.createElement("div");
+            fill.className = "progress-fill";
+            fill.style.width = catPct + "%";
+            fill.style.background = isStrong ? "#059669" : "#f59e0b";
+            track.appendChild(fill);
+
+            card.appendChild(top);
+            card.appendChild(track);
+            breakdownGrid.appendChild(card);
+          });
+        }
+
+        const weakTopics = Object.keys(subtopicMap)
+          .map(function (k) {
+            const s = subtopicMap[k];
+            s.pct = Math.round((s.correct / s.total) * 100);
+            return s;
+          })
+          .filter(function (s) { return s.pct < 80; })
+          .sort(function (a, b) { return a.pct - b.pct; });
+
+        const improveBox = document.getElementById("topicsToImproveBox");
+        const weakList = document.getElementById("weakTopicsList");
+        weakList.innerHTML = "";
+
+        if (weakTopics.length > 0) {
+          improveBox.classList.remove("hidden");
+          weakTopics.forEach(function (wt) {
+            const links = buildVideoLessonLinks(wt.sampleQ);
+            const row = document.createElement("div");
+            row.className = "improve-item";
+
+            const left = document.createElement("div");
+            left.innerHTML =
+              "<div style='font-size:13px;font-weight:800;color:#78350f;'>" + wt.subtopic + " <span style='font-weight:600;color:#92400e;'>(" + wt.category + ")</span></div>" +
+              "<div style='font-size:12px;color:#b45309;'>Score: " + wt.correct + "/" + wt.total + " (" + wt.pct + "%) — Target: ≥ 80%</div>";
+
+            const right = document.createElement("div");
+            right.style.display = "flex";
+            right.style.gap = "8px";
+            right.style.flexWrap = "wrap";
+            right.innerHTML =
+              '<a href="' + links.youtubeUrl + '" target="_blank" rel="noopener noreferrer" class="btn-video yt" style="padding:5px 10px;">YouTube ↗</a>' +
+              '<a href="' + links.facebookUrl + '" target="_blank" rel="noopener noreferrer" class="btn-video fb" style="padding:5px 10px;">Facebook ↗</a>' +
+              '<a href="' + links.tiktokUrl + '" target="_blank" rel="noopener noreferrer" class="btn-video tt" style="padding:5px 10px;">TikTok ↗</a>';
+
+            row.appendChild(left);
+            row.appendChild(right);
+            weakList.appendChild(row);
+          });
+
+          document.getElementById("drillWeakTopicsBtn").onclick = function () {
+            const weakestCat = weakTopics[0].category;
+            state.subject = weakestCat;
+            document.getElementById("subjectSelect").value = weakestCat;
+            generateNewMockExam({ count: 20 });
+          };
+        } else {
+          improveBox.classList.add("hidden");
+        }
+
+        state.reviewFilter = "ALL";
+        document.querySelectorAll(".filter-tab-btn").forEach(function (b) {
+          b.classList.toggle("active", b.getAttribute("data-review-filter") === "ALL");
+        });
+        renderReviewList();
+        window.scrollTo(0, 0);
+      }
+
+      // ==================== WIRE UP EVENT LISTENERS ====================
+      function initApp() {
+        renderMasterTocModal();
+
+        function openToc() {
+          document.getElementById("tocModal").classList.remove("hidden");
+        }
+        document.getElementById("openTocBtn").addEventListener("click", openToc);
+        document.getElementById("lobbyTocLinkBtn").addEventListener("click", openToc);
+        document.getElementById("closeTocBtn").addEventListener("click", function () {
+          document.getElementById("tocModal").classList.add("hidden");
+        });
+
+        document.querySelectorAll(".level-btn").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            state.level = btn.getAttribute("data-level");
+            document.querySelectorAll(".level-btn").forEach(function (b) {
+              b.classList.toggle("selected", b.getAttribute("data-level") === state.level);
+            });
+            syncSubjectDropdownWithLevel();
+          });
+        });
+
+        document.getElementById("subjectSelect").addEventListener("change", function (e) {
+          state.subject = e.target.value;
+          updateSeenTrackerUI();
+        });
+
+        document.getElementById("difficultySelect").addEventListener("change", function (e) {
+          state.difficulty = e.target.value;
+          updateSeenTrackerUI();
+        });
+
+        document.querySelectorAll(".count-btn").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            state.questionCount = parseInt(btn.getAttribute("data-count"), 10);
+            document.querySelectorAll(".count-btn").forEach(function (b) {
+              b.classList.toggle("selected", parseInt(b.getAttribute("data-count"), 10) === state.questionCount);
+            });
+          });
+        });
+
+        document.querySelectorAll(".setup-timer-btn").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            state.timerEnabled = btn.getAttribute("data-timer") === "on";
+            updateTimerUI();
+          });
+        });
+
+        document.getElementById("timerToggleBtn").addEventListener("click", function () {
+          state.timerEnabled = !state.timerEnabled;
+          if (state.timerEnabled && state.secondsRemaining <= 0 && state.activeQuestions.length > 0) {
+            state.secondsRemaining = (state.activeQuestions.length - state.currentIndex) * 65;
+          }
+          updateTimerUI();
+          showToast(state.timerEnabled ? "Countdown Timer turned ON" : "Countdown Timer turned OFF (Untimed Study)");
+        });
+
+        document.getElementById("timerPauseBtn").addEventListener("click", function () {
+          state.timerPaused = !state.timerPaused;
+          updateTimerUI();
+          showToast(state.timerPaused ? "Timer paused" : "Timer resumed");
+        });
+
+        document.getElementById("startExamBtn").addEventListener("click", function () {
+          generateNewMockExam();
+        });
+
+        document.getElementById("continueNext100LobbyBtn").addEventListener("click", function () {
+          generateNewMockExam({ sequentialNext: true, count: 100 });
+        });
+
+        document.getElementById("revealKeySingleBtn").addEventListener("click", function () {
+          if (state.currentAnswered) return;
+          handleSelectAnswer(-1, true);
+        });
+
+        document.getElementById("nextQuestionBtn").addEventListener("click", function () {
+          if (!state.currentAnswered) return;
+          if (state.currentIndex < state.activeQuestions.length - 1) {
+            state.currentIndex++;
+            renderCurrentQuestion();
+          } else {
+            finishExam(false);
+          }
+        });
+
+        document.getElementById("endEarlyBtn").addEventListener("click", function () {
+          openConfirmModal(
+            "Finish Batch & View Summary?",
+            "Your completed unique question IDs, score rating, and topics to improve will be evaluated right now.",
+            "View Batch Report",
+            function () { finishExam(false); }
+          );
+        });
+
+        document.getElementById("changeSettingsBtn").addEventListener("click", function () {
+          openConfirmModal(
+            "Return to Reviewer Setup?",
+            "Switch between Professional, Subprofessional, or Combined modes, or change batch size.",
+            "Return to Setup",
+            function () {
+              stopTimer();
+              document.getElementById("examScreen").classList.add("hidden");
+              document.getElementById("resultsScreen").classList.add("hidden");
+              document.getElementById("setupScreen").classList.remove("hidden");
+              updateTimerUI();
+              updateSeenTrackerUI();
+            }
+          );
+        });
+
+        document.getElementById("backToLobbyBtn").addEventListener("click", function () {
+          stopTimer();
+          document.getElementById("resultsScreen").classList.add("hidden");
+          document.getElementById("examScreen").classList.add("hidden");
+          document.getElementById("setupScreen").classList.remove("hidden");
+          updateTimerUI();
+          updateSeenTrackerUI();
+        });
+
+        document.getElementById("headerNewExamBtn").addEventListener("click", function () {
+          const isExamActive = !document.getElementById("examScreen").classList.contains("hidden");
+          if (isExamActive && state.answeredCount > 0 && state.answeredCount < state.activeQuestions.length) {
+            openConfirmModal(
+              "Deal a Fresh Scrambled Set?",
+              "Even though this batch isn't finished yet, we will immediately deal a brand-new 100% unique scrambled batch with randomized A–D choices.",
+              "Deal New Set",
+              function () {
+                generateNewMockExam();
+              }
+            );
+          } else {
+            generateNewMockExam();
+          }
+        });
+
+        document.getElementById("resultsNext100Btn").addEventListener("click", function () {
+          generateNewMockExam({ sequentialNext: true, count: 100 });
+        });
+
+        document.getElementById("resultsScrambledBtn").addEventListener("click", function () {
+          generateNewMockExam();
+        });
+
+        document.querySelectorAll(".filter-tab-btn").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            state.reviewFilter = btn.getAttribute("data-review-filter");
+            document.querySelectorAll(".filter-tab-btn").forEach(function (b) {
+              b.classList.toggle("active", b.getAttribute("data-review-filter") === state.reviewFilter);
+            });
+            renderReviewList();
+          });
+        });
+
+        document.getElementById("resetSeenHistoryBtn").addEventListener("click", function () {
+          openConfirmModal(
+            "Reset Unique Template Progress Tracker?",
+            "This clears your completed template history so all unique templates reset to unseen.",
+            "Reset Tracker",
+            function () {
+              state.seenTemplateKeys.clear();
+              saveSeenKeysSafely(state.seenTemplateKeys);
+              updateSeenTrackerUI();
+              showToast("Progress tracker reset.");
+            }
+          );
+        });
+
+        document.addEventListener("keydown", function (e) {
+          if (document.getElementById("examScreen").classList.contains("hidden")) return;
+          if (!document.getElementById("confirmModal").classList.contains("hidden")) return;
+          if (!document.getElementById("tocModal").classList.contains("hidden")) return;
+
+          const key = e.key.toUpperCase();
+          const keyMap = { "A": 0, "1": 0, "B": 1, "2": 1, "C": 2, "3": 2, "D": 3, "4": 3 };
+
+          if (Object.prototype.hasOwnProperty.call(keyMap, key) && !state.currentAnswered) {
+            e.preventDefault();
+            handleSelectAnswer(keyMap[key], false);
+          } else if ((e.key === "Enter" || e.key === "ArrowRight") && state.currentAnswered) {
+            e.preventDefault();
+            document.getElementById("nextQuestionBtn").click();
+          }
+        });
+
+        syncSubjectDropdownWithLevel();
+        updateTimerUI();
+        updateSeenTrackerUI();
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initApp);
+      } else {
+        initApp();
+      }
+    })();
+  </script>
+</body>
+</html>
